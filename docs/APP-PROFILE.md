@@ -59,6 +59,11 @@ new coloured badge to the face. Add it to the details instead.
 - **A filter:** a `<select>` or checkbox inside `#filters`, wired into `apply()` and the badge count. Keep 4 checkboxes at most in `.checks`.
 - **A page:** see the 5-tab note above.
 
+## Layout rules learned the hard way
+
+- **Never `overflow-wrap: anywhere` or `word-break: break-all`.** In a table they let a column shrink to one letter wide (the Finalists table, Dec 1, 2026). Use `break-word`.
+- Table cells with 50+ characters get the `long` class from the shell script, which gives a 13em minimum. Rebuilds keep the `SHELL: Pocket App` blocks, so this keeps working as notes change.
+
 ## Checks before push
 
 ```bash

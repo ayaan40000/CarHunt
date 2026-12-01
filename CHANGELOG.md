@@ -1,5 +1,10 @@
 # CarHunt — Changelog
 
+## 2026-12-01 — Fix: Finalists and FAQ tables squashed on phones
+
+- The Finalists table crushed the Blockers and Next-step notes into a column 41–54px wide, and its Price, Miles and Grade headings broke one letter per line. The FAQ's Android Auto table did the same. The cause was `overflow-wrap: anywhere` in the app-shell layer, which lets a table shrink a column to one letter. It is now `break-word`, and cells holding a sentence keep a readable width (13em), so the table scrolls inside its box instead.
+- `ui-check` (the shared phone audit) now also fails on squashed text, words broken a letter per line, and text running outside its box, and it opens pages no tab reaches (`extraViews`). The shared docs say how to keep long values from breaking layouts, and the new-dashboard starter's list rows and tables now wrap long values. `gov.html` is now in the audit too.
+
 ## 2026-12-01 — App shell: bottom tab bar, no sideways scroll, quieter cards
 
 - The board now behaves like a phone app. The five tabs moved to a **bottom tab bar** with icons (top row kept on desktop), the header is one compact line plus a one-line summary, and the stamp is a single quiet line.

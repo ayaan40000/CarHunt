@@ -183,13 +183,15 @@ header h1{font-size:16.5px;line-height:1.25;min-width:0;text-wrap:balance}
 /* Inputs and wide content never push the page sideways */
 .est-in{width:100%;min-height:44px;margin-top:4px;padding:8px 10px;font-size:16px;border:1.5px solid #b7c0b2;border-radius:10px;background:#fff;color:var(--ink)}
 .fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.fgrid label{overflow-wrap:anywhere}
+.fgrid label{overflow-wrap:break-word}
 .table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:8px 0}
 .table-scroll table{min-width:100%}
-main,section.help,.card{overflow-wrap:anywhere}
+main,section.help,.card{overflow-wrap:break-word}
 .vin-in{min-width:0;width:100%}
 @media (max-width:719px){.fgrid .wide{grid-column:1/-1}}
 @media (min-width:720px){.fgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Sentence-length cells (notes, next steps) keep a readable width; the table scrolls in its box instead of squashing them. */
+.table-scroll td.long{min-width:13em}
 /* /SHELL: Pocket App layer */
 </style></head><body>
 <header><div class="brandrow"><img class="brandlogo" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20256%20256%22%20width%3D%22256%22%20height%3D%22256%22%20role%3D%22img%22%3E%3Ctitle%3ECarHunt%20logo%20favicon%3C%2Ftitle%3E%3Crect%20width%3D%22256%22%20height%3D%22256%22%20rx%3D%2256.3%22%20fill%3D%22%23123524%22%2F%3E%3Cg%20transform%3D%22translate%2825.6%2025.6%29%20scale%280.8%29%22%3E%3Cpath%20fill%3D%22%23F2B33D%22%20fill-rule%3D%22evenodd%22%20d%3D%22M24.0%20236.0%20L116.0%2024.0%20L140.0%2024.0%20L232.0%20236.0%20L186.0%20236.0%20L128.0%20100.0%20L70.0%20236.0Z%22%2F%3E%3Cpath%20fill%3D%22%23F5EFE0%22%20fill-rule%3D%22evenodd%22%20d%3D%22M136.0%20150.0%20L136.0%20236.0%20L120.0%20236.0%20L120.0%20150.0Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E" alt="" width="34" height="34"><h1>Reliable car under $15,000 — Houston</h1></div><p class="boardsum">44 listings · 34 meet all must-haves · Nov 26, 2026</p></header>
@@ -1628,6 +1630,8 @@ apply();
   var w=document.createElement('div'); w.className='table-scroll'; w.setAttribute('role','region'); w.setAttribute('tabindex','0'); w.setAttribute('aria-label','Table — scroll sideways');
   t.parentNode.insertBefore(w,t); w.appendChild(t);
  });
+ // 3b. Cells holding a sentence get a readable minimum width (CSS td.long) so a wide table scrolls instead of squashing them.
+ document.querySelectorAll('main td').forEach(function(td){ if(td.textContent.replace(/\s+/g,' ').trim().length>=50) td.classList.add('long'); });
  // 4. Deep links (#listings, #finalists, #help, #paperwork, #visual), Back, scroll memory.
  var orig=window.showTab, current='list', mem={};
  function sync(t){Object.keys(KEY).forEach(function(id){var b=document.getElementById(id); if(b){if(KEY[id]===t)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');}});}

@@ -2,5 +2,11 @@
   "serve": ".",
   "base": "/",
   "views": "auto",
-  "tabSelector": "nav.tabs button"
+  "tabSelector": "nav.tabs button",
+  "extraViews": [
+    {
+      "name": "gov-page",
+      "path": "gov.html"
+    }
+  ]
 }
