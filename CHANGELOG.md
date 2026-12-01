@@ -1,5 +1,13 @@
 # CarHunt — Changelog
 
+## 2026-12-01 — App shell: bottom tab bar, no sideways scroll, quieter cards
+
+- The board now behaves like a phone app. The five tabs moved to a **bottom tab bar** with icons (top row kept on desktop), the header is one compact line plus a one-line summary, and the stamp is a single quiet line.
+- Fixed the page scrolling sideways on phones (the 5th tab, the Finalists table and the estimator grid all overflowed). Wide tables now scroll inside their own box, and the estimator inputs are full-size.
+- Card faces are calmer. "Checked …" and "Estimate confidence …" read as one grey line instead of two pills, "Price changed" is a soft amber chip, and "Meets all must-haves" is in sentence case. All the same information is still there.
+- Deep links (`#listings`, `#finalists`, `#help`, `#paperwork`, `#visual`), Back between tabs, and scroll memory per tab.
+- New shared frontend system in `docs/frontend-system/`, with the app profile in `docs/APP-PROFILE.md`, the review in `docs/UI-REVIEW-2026-12.md`, a phone audit (`ui-check`), and a Claude Code skill. `docs/METHOD.md` now requires every rebuild to carry the two Pocket App shell blocks forward. No data changes.
+
 ## 2026-11-27 — New logo
 
 - New CarHunt logo: the **"Grade-A Road"**. Road edges meet in an amber A, with cream lane dashes running up the middle, on the deep-green tile. It ties the mark to the A+ to F deal grades and replaces the cream car front.

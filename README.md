@@ -32,6 +32,10 @@ Honest headline (Nov 26, 2026): **34 of 44 listings meet all must-haves** — le
 
 Key dashboard rules: Android Auto on each card is the expert matrix verdict for that year/trim (not the seller's claim — mismatches are flagged), the underpriced flag is measured against the market estimate (median of KBB, CarGurus, Edmunds and dealer comparable figures, named per record), and every card shows its A+ to F grade from the rubric in `docs/METHOD.md`.
 
+## Frontend system (for whoever maintains the page)
+
+The page is a phone home-screen app built on the shared **Pocket App System** (`docs/frontend-system/`, the same folder in all of the owner's dashboard repos). Start with `docs/APP-PROFILE.md`: it says what is shell, what is data, how to add a car, a filter or a page, and which checks must pass (`node docs/frontend-system/ui-check.cjs`). The latest UI review is `docs/UI-REVIEW-2026-12.md`. Claude Code picks the system up automatically via `.claude/skills/pocket-app-ui/`.
+
 ## How it updates
 
 A refresh re-runs the Facebook Marketplace sweep via the Pi browser only (see `docs/METHOD.md`), replaces `data/listings.json` with the new sweep only, regenerates the dashboard, updates the data stamp date, and republishes the files to this repo. Every publish passes the Phase 0 publish gate in `docs/METHOD.md` first: duplicates are reconciled by Marketplace item ID, conflicts are adjudicated against the expert guide, and every card shows its open blockers. Since Phase 3 (2026-11-17), Carvana search results are also screened as a supplementary source; Carvana candidates are staged as sourced-unverified and are re-verified in a live browser on Thursdays before they can ship. Since 2026-11-18 the data flows through the SQLite store in `data/carhunt.db`: staging is imported into the DB, the board is edited there, `data/listings.json` is exported from it, and the export must pass the round-trip verify before the dashboard is rebuilt. Research only — no sellers are contacted and nothing is purchased.
