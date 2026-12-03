@@ -1,10 +1,10 @@
 # FAQ & Help — Reliable Car Under $15,000 (Houston)
 
-Data stamp: Listings from Facebook Marketplace sweeps, Nov 26, 2026 — full re-verification plus fresh sweep; listings sell fast; a car shown here may already be gone.
+Data stamp: Listings from Facebook Marketplace sweeps, Dec 3, 2026 — full re-verification plus fresh sweep; listings sell fast; a car shown here may already be gone.
 
 Owner's criteria: under $15,000 cash (raised from $12,000 on 2026-11-04), any body type except trucks and compact hatchbacks, at most 100,000 miles, factory Android Auto + reverse camera required. Private sellers and gas/hybrid preferred. Models with reliability concerns or major recalls are excluded outright. Every deal is graded A+ to F against a market value estimate.
 
-**Honest headline:** 10 of the 15 cars meet ALL must-haves — led by the 2024 Chevrolet Malibu LT in Katy ($9,799, 52,000 mi, grade A, 42.5% below estimate). 13 listings checked this week were excluded under the reliability/title rule and are not shown.
+**Honest headline:** 33 of the 45 cars meet ALL must-haves — led by the 2022 Chevrolet Malibu LS in Houston ($8,500, 88,000 mi, grade A, 43.1% below estimate), the 2018 Subaru Outback 2.5i in Houston ($8,500, 71,600 mi, grade A, 36.6% below estimate) and the 2020 Chevrolet Malibu RS in Houston ($8,500, 81,000 mi, grade A, 35.4% below estimate). Three checked listings were sold or removed and dropped; nine were unreachable behind a Facebook login wall and are held as unverified, not shipped.
 
 Jargon in one line: **Trim** = version of the same car (LX basic, EX mid, Touring high). **CVT** = automatic with a belt instead of fixed gears. Hybrid **eCVT** is a different, simpler, stronger device — not a belt CVT. **PPI** = pre-purchase inspection by your own mechanic. **Android Auto (AA)** = Google's system that puts your phone's maps/calls/music on the car's screen; in this budget it is wired (USB cable) on effectively every car.
 
