@@ -1,162 +1,309 @@
 [
   {
-    "url": "https://www.facebook.com/marketplace/item/1124947977211946/",
+    "url": "https://www.facebook.com/marketplace/item/29827087336916304/",
     "year": 2022,
     "make": "Honda",
     "model": "Civic",
     "trim": "Sport Sedan 4D",
-    "price": 11400,
-    "mileage": 72000,
-    "location": "Katy, TX",
-    "seller": "Gregori Varela (private seller, Facebook Marketplace; joined 2009)",
+    "price": 10500,
+    "mileage": 57000,
+    "location": "Houston, TX",
+    "seller": "Alejando Escobar (joined 2026)",
     "hybrid": false,
     "android_auto": true,
     "reverse_cam": true,
     "lane_assist": null,
     "reliability_score": 4,
-    "market_value_estimate": 21488,
-    "discount_pct": 46.9,
+    "market_value_estimate": 21042,
+    "discount_pct": 50.1,
     "deal_flag": true,
     "pref_score": 3,
     "meets_criteria": true,
-    "notes": "NEW FIND 2026-12-17 (Thursday fresh sweep, Civic screen): 2022 Civic Sport sedan, $11,400, 72,000 mi, Katy, private, paid off, 2 owners, listed 16 hours ago, no description. Same-day estimate $21,488 (median of KBB Sport fair purchase $20,900, VinAssessment 60–75k-mi band $21,488, CarMax comparable Sport 77k mi $21,998) — 47.0% under, the deepest discount on the board. Grade A: base A, private seller +1, capped below A+ (reliability 4, not 5). Reliability 4/5 scored 2026-12-17 (2.0L NA powertrain; steering-recall complaint volume keeps it from 5). AA + reverse camera standard on Sport. CAUTION: price is below CarMax recent-offer levels (~$15,000 at this mileage) — title/accident/odometer verification is the whole ballgame.",
+    "notes": "NEW 2026-12-21. Grade A: base A (>=25%), rel 4 neutral, 57k +1, private +1, A+ reserved (rel not 5). STANDOUT economics with title caveat above. RE-VERIFIED 2026-12-24: live, unchanged at $10,500 / 57,000 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
     "seller_type": "private",
     "grade": "A",
-    "estimate_sources": "KBB fair purchase (Sport), VinAssessment 60–75k-mi band (all trims), CarMax comparable asking (Sport, 77k mi)",
-    "engine": "2.0L K20C2 I4",
-    "engine_evidence": "Factory fit: 2022 Civic Sport sedan is 2.0L-only (1.5T is EX and above)",
-    "title_status": "unknown",
-    "title_evidence": "No title statement and no description in the listing (opened live 2026-12-17); FB shows paid off, 2 owners",
+    "estimate_sources": "KBB Fair Purchase Sport Sedan, Ridekick Sport typical asking, CarGurus model average (same-day check 2026-12-21); no CarMax figure",
+    "engine": "2.0L K20C2 naturally aspirated (Sport trim-implied; not 1.5T)",
+    "engine_evidence": "2022 Civic Sport sedan = 2.0L; AA wired standard Sport, camera standard. Reliability 4/5 per universe Dec 17 scoring; steering recall 24V-744 VIN check mandatory.",
+    "title_status": "clear-history-only",
+    "title_evidence": "Structured: 2 owners, paid off, clear history. No title-brand statement in description ('Anda al 100' only). SRP showed $12,000, detail $10,500, listed 3 weeks.",
     "verification_blockers": [
-      "Title brand completely unstated and no description — clean title in hand + VIN checks before any deposit; asking is below wholesale offer levels for the mileage",
-      "Steering recall 24V-744 (2022–2025 Civic) must show complete by VIN; highway test for sticky steering",
-      "A/C condenser warranty extension does not cover 2022 — test A/C cold at idle and on the road",
-      "Listed under a day ago — verify the car exists and the odometer reads 72,000"
+      "TITLE UNSTATED at 50.1% under estimate — verify clean title in hand/VIN history before travelling; discount this large usually means rebuilt/salvage or worse",
+      "Steering recall 24V-744 completion by VIN",
+      "Seller joined 2026, minimal description — verify existence/ownership in person, no deposit"
     ],
-    "first_seen_at": "2026-12-17",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "first_seen_at": "2026-12-21",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
     "price_history": [
       {
-        "date": "2026-12-17",
-        "price": 11400
+        "date": "2026-12-21",
+        "price": 10500
+      }
+    ],
+    "estimate_components": [
+      {
+        "provider": "KBB 2022 Civic Sport Sedan Fair Purchase",
+        "figure": 20900,
+        "figure_type": "fair-purchase",
+        "date": "2026-12-21"
+      },
+      {
+        "provider": "Ridekick 2022 Civic Sport typical asking",
+        "figure": 22088,
+        "figure_type": "average-asking",
+        "date": "2026-12-21"
+      },
+      {
+        "provider": "CarGurus 2022 Civic average price (model-wide)",
+        "figure": 21042,
+        "figure_type": "average-asking",
+        "date": "2026-12-21"
+      }
+    ],
+    "estimate_confidence": "Medium",
+    "estimate_confidence_reason": "Multi-source same-day; one model-wide average input.",
+    "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $10,542 under the $21,042 estimate (50.1% under) — the deepest discount on the board, and the title is not stated clean (clear history only). That gap is either the deal of the board or a rebuilt/salvage story: get the VIN and a photo of the title brand from home first, no deposit, and verify the seller (joined 2026, minimal description) actually owns the car. If the title is clean and in the seller name, move the same day — do not haggle first.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2022_Honda_Civic_Sport%2C_Front_Right%2C_06-20-2021.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2022 Honda Civic Sport sedan (11th generation) (File: 2022 Honda Civic Sport, Front Right, 06-20-2021.jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/1446252490369843/",
+    "year": 2022,
+    "make": "Chevrolet",
+    "model": "Malibu",
+    "trim": "2LT Sedan 4D",
+    "price": 8200,
+    "mileage": 87400,
+    "location": "Meadows Place, TX",
+    "seller": "Merlys Melo Perez (private seller, Facebook Marketplace; joined 2017)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 3,
+    "market_value_estimate": 15998,
+    "discount_pct": 48.7,
+    "deal_flag": true,
+    "pref_score": 2,
+    "meets_criteria": true,
+    "notes": "NEW FIND 2026-12-24 (Thursday fresh sweep, Malibu screen): 2022 Malibu 2LT, $8,200, 87,400 mi, Meadows Place, private, title unstated, listed 5 weeks ago. Same-day LT-proxy estimate $15,998 (median of KBB LT fair purchase $14,150, CarMax comparable 1LT 97,187 mi $15,998 via OAV, Ridekick LT typical asking $16,010) — 48.7% under. Grade A: base A, reliability 3 -1, private seller +1. AA wireless + camera standard on 2021+ Malibu. Malibu lower-preference family: no grade penalty, loses headline/finalist ties. CAUTION: title unknown at this discount.",
+    "body_type": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "private",
+    "grade": "A",
+    "estimate_sources": "KBB fair purchase (LT proxy) $14,150; CarMax comparable 1LT 97,187 mi $15,998 (via OAV); Ridekick LT typical asking $16,010",
+    "engine": "1.5L turbo + CVT",
+    "engine_evidence": "Factory fit: 2022 Malibu LT/2LT = 1.5L turbo + CVT",
+    "title_status": "unknown",
+    "title_evidence": "No title statement in the listing (opened live 2026-12-24)",
+    "verification_blockers": [
+      "Title brand completely unstated at 48.7% under estimate — clean title in seller name, VIN/odometer and history physically checked before any deposit",
+      "Rearview-camera recall 26V212000 remedy proof by VIN (the gate feature itself is the recalled part)",
+      "CVT test-drive check: shudder/surge at 25-60 mph = walk; 1.5T oil/service history",
+      "Listed 5 weeks — verify still available and why unsold; Malibu is the lower-preference family"
+    ],
+    "first_seen_at": "2026-12-24",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-24",
+        "price": 8200
       }
     ],
     "estimate_components": [
       {
         "provider": "KBB",
-        "figure": 20900,
+        "figure": 14150,
         "figure_type": "fair-purchase",
-        "date": "2026-12-17"
+        "date": "2026-12-24"
       },
       {
-        "provider": "VinAssessment",
-        "figure": 21488,
-        "figure_type": "average-asking",
-        "date": "2026-12-17"
-      },
-      {
-        "provider": "CarMax",
-        "figure": 21998,
+        "provider": "CarMax (via OAV)",
+        "figure": 15998,
         "figure_type": "comparable-asking",
-        "date": "2026-12-17"
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "Ridekick",
+        "figure": 16010,
+        "figure_type": "average-asking",
+        "date": "2026-12-24"
       }
     ],
     "estimate_confidence": "Medium",
-    "estimate_confidence_reason": "Multi-source same-day; VinAssessment input is an all-trim proxy and KBB is typical-mileage.",
-    "estimate_carmax_note": "CarMax figure IS included: $21,998 comparable asking price (Sport, 77k mi) — an asking price, not a CarMax offer.",
+    "estimate_confidence_reason": "3 providers/same cycle, but 2022 retail trims were LS/RS/LT/Premier (2LT is an equipment-group designation, not in KBB/Ridekick tables), so inputs are LT/1LT proxy; KBB/Ridekick typical-mileage (87.4k is high for a 2022).",
+    "estimate_carmax_note": "CarMax figure included: $15,998 comparable asking price (1LT, 97,187 mi, via OAV listing of the CarMax Kenner car) — an asking price, not a CarMax offer.",
     "listing_source": "Facebook Marketplace",
-    "negotiation_notes": "Priced $10,088 under the $21,488 estimate (47.0% under) and listed under a day ago — if the title is clean this will not wait, but the price is below even wholesale offer levels, so the title/VIN/odometer checks come before any deposit or travel. Get the VIN and a title photo from home first; a clean answer means move the same day.",
-    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2022_Honda_Civic_Sport%2C_Front_Right%2C_06-20-2021.jpg?width=640",
-    "representative_image_source": "Wikimedia Commons — 2022 Honda Civic Sport sedan (11th generation) (File: 2022 Honda Civic Sport, Front Right, 06-20-2021.jpg)"
+    "negotiation_notes": "Priced $7,798 under the $15,998 estimate (48.7% under), title completely unknown, listed 5 weeks — treat as unverified until a clean title in the seller name, VIN/odometer and history are physically checked; do not headline it as a bargain on the estimate alone. Malibu is the lower-preference family and the rearview-camera recall 26V212000 remedy must show on the VIN. No deposit before paperwork.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chevrolet%20Malibu%20LT%20%28IX%2C%20Facelift%29%20%E2%80%93%20f%2030092022.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2019–2025 Chevrolet Malibu (facelift) (File: Chevrolet Malibu LT (IX, Facelift) – f 30092022.jpg)"
   },
   {
-    "url": "https://www.facebook.com/marketplace/item/1166348779191115/",
-    "year": 2020,
-    "make": "Ford",
-    "model": "Fusion",
-    "trim": "SEL Sedan 4D",
-    "price": 7400,
-    "mileage": 80000,
+    "url": "https://www.facebook.com/marketplace/item/1506900478292093/",
+    "year": 2021,
+    "make": "Mazda",
+    "model": "Mazda3",
+    "trim": "Trim not stated",
+    "price": 8800,
+    "mileage": 65000,
     "location": "Houston, TX",
-    "seller": "Leo Leon",
+    "seller": "RG Edrg Rg (25 reviews, joined 2022)",
     "hybrid": false,
     "android_auto": true,
     "reverse_cam": true,
     "lane_assist": null,
-    "reliability_score": 3.5,
-    "market_value_estimate": 13894,
+    "reliability_score": 4,
+    "market_value_estimate": 16500,
     "discount_pct": 46.7,
     "deal_flag": true,
-    "pref_score": 2,
+    "pref_score": 3,
     "meets_criteria": true,
-    "notes": "IN FRAME and meets all must-haves: 2020 Fusion SEL, 2.0L EcoBoost (not the excluded 1.5L), factory Android Auto (SYNC 3 standard on SEL) and standard rearview camera, 80,000 mi per the structured field — but the description says 88,000 mi, a mileage conflict to resolve at viewing. $7,400 private sale (cut from $7,900 in the search results), listed a week ago, 1 owner, clean title stated, paid off, clear history. Same-day estimate $13,894 (median of KBB Fair Purchase $13,887, J.D. Power average paid $11,023, CarResaleValue SEL at-equal-miles $13,900, UseCarScout SEL average asking $14,478) — 46.7% under, deal_flag true. Grade A: base A from the >=25% gap, reliability 3.5 -1, private seller +1; A+ not reached (reliability is 3.5, not 5, and mileage is over 75,000). Cross-check: CarGurus 2020 Fusion model-wide average $12,998. Seller Leo Leon, highly rated, 23 reviews, joined 2025. The 2.0L EcoBoost carries a lesser-degree coolant-intrusion risk vs the excluded 1.5L — check coolant level / cold-start misfire at PPI. STANDOUT: grade A with all must-haves confirmed — reportable the same day per the sweep rules. RE-VERIFIED 2026-12-09: live, unchanged at $7,400 / 80,000 mi. RE-VERIFIED 2026-12-17: live, unchanged at $7,400 / 80,000 mi.",
+    "notes": "NEW 2026-12-23, just listed. Grade A provisional economics: base A (46.7% under proxy estimate), rel 4 neutral, 65k neutral, private +1. NOT a confirmed standout until trim + clean title verified — verify first, move fast if clean. RE-VERIFIED 2026-12-24: live, unchanged at $8,800 / 65,000 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
     "seller_type": "private",
     "grade": "A",
-    "estimate_sources": "KBB Fair Purchase Price, J.D. Power average price paid, CarResaleValue SEL at-equal-miles, UseCarScout SEL average asking",
-    "engine": "2.0L EcoBoost I4",
-    "engine_evidence": "Factory fit: the 2020 Fusion SEL is 2.0L EcoBoost standard; the listing does not state the engine.",
-    "title_status": "clean-stated",
-    "title_evidence": "Listing states 'Clean title', 'This vehicle is paid off', 'Clear history'.",
+    "estimate_sources": "KBB 2021 Mazda3 2.5 S Fair Purchase/Fair Market, CarGurus 2021 Mazda3 average (same-day check 2026-12-23); no CarMax figure",
+    "engine": "2.5L Skyactiv-G (seller-stated \"2.5\"; NA vs Turbo unverified)",
+    "engine_evidence": "Gate: 2021 Mazda3 2.5 S+ AA standard, 2.0 base no AA — seller-stated 2.5 puts it in AA trims if NA; camera standard. Trim unstated.",
+    "title_status": "paid-off-only",
+    "title_evidence": "Structured: 1 owner, paid off. No title-brand statement. Listed 13 hours ago, cash only.",
     "verification_blockers": [
-      "Mileage conflict: structured field 80,000 mi vs description 88,000 mi — confirm the odometer in person",
-      "Engine not stated in listing — 2.0L assigned by factory fit for the SEL trim; confirm under the hood / by VIN",
-      "2.0L EcoBoost coolant-intrusion risk (lesser degree than the excluded 1.5L) — check coolant level and cold-start behaviour at PPI"
+      "Title brand completely unstated — verify clean title in hand before anything",
+      "Verify trim/engine by VIN: 2.5 NA (rel 4) vs 2.5 Turbo (rel 3, oil consumption) changes grade",
+      "Cash-only + ~47% under estimate — scam/title-washing screen, history report, PPI"
     ],
-    "first_seen_at": "2026-12-07",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "first_seen_at": "2026-12-23",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
     "price_history": [
       {
-        "date": "2026-12-07",
-        "price": 7400
+        "date": "2026-12-23",
+        "price": 8800
       }
     ],
     "estimate_components": [
       {
-        "date": "2026-12-07",
-        "figure": 13887,
+        "date": "2026-12-23",
+        "figure": 15600,
         "figure_type": "fair-purchase",
-        "provider": "KBB"
+        "provider": "KBB 2021 Mazda3 2.5 S Fair Purchase Price"
       },
       {
-        "date": "2026-12-07",
-        "figure": 11023,
-        "figure_type": "retail",
-        "provider": "J.D. Power"
+        "date": "2026-12-23",
+        "figure": 16500,
+        "figure_type": "fair-purchase",
+        "provider": "KBB 2021 Mazda3 2.5 S Fair Market Price"
       },
       {
-        "date": "2026-12-07",
-        "figure": 13900,
-        "figure_type": "comparable-asking",
-        "provider": "CarResaleValue"
-      },
-      {
-        "date": "2026-12-07",
-        "figure": 14478,
+        "date": "2026-12-23",
+        "figure": 18303,
         "figure_type": "average-asking",
-        "provider": "UseCarScout"
+        "provider": "CarGurus 2021 Mazda3 average price"
+      }
+    ],
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Trim unstated — 2.5 S proxy estimate; CarGurus figure model-wide incl. Turbo/hatch.",
+    "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $7,700 under a proxy-trim estimate (46.7% under), cash only, title brand completely unstated and the trim/engine unverified (seller-stated \"2.5\" — NA vs Turbo changes the reliability score). No offer until the VIN establishes trim/engine and the clean title is seen in hand; treat the cash-only + deep-discount combination as a scam/title-washing screen first, a bargain second.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2024_Mazda3_%28BP%29_G20_Evolve_sedan%2C_Verdun%2C_South_Australia_2024-03-07.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2024 Mazda3 (BP) G20 Evolve sedan (File: 2024 Mazda3 (BP) G20 Evolve sedan, Verdun, South Australia 2024-03-07.jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/1896180665163071/",
+    "year": 2023,
+    "make": "Toyota",
+    "model": "Corolla",
+    "trim": "LE Sedan 4D",
+    "price": 9850,
+    "mileage": 95000,
+    "location": "Houston, TX",
+    "seller": "Juan Carlos Ramirez (132 reviews, joined 2013)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 4,
+    "market_value_estimate": 17998,
+    "discount_pct": 45.3,
+    "deal_flag": true,
+    "pref_score": 3,
+    "meets_criteria": true,
+    "notes": "NEW FIND 2026-12-24 (Thursday fresh sweep, Corolla screen): 2023 Corolla LE, $9,850, 95,000 mi, Houston, private, clean title stated, listed 4 days ago. Same-day estimate $17,998 (median of AutoDealersHub 90k-120k-mi band $16,995, CarMax comparable LE 91,451 mi $17,998, KBB LE fair purchase $18,300) — 45.3% under. Grade A: base A, reliability 4 neutral, 90-100k mi -1, private seller +1. AA + camera standard on 2021+ Corolla. CAUTION: deepest fresh discount despite the clean-title statement — paperwork verification first.",
+    "body_type": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "private",
+    "grade": "A",
+    "estimate_sources": "AutoDealersHub 90k-120k-mi band typical asking $16,995 (all trims); CarMax comparable LE 91,451 mi $17,998; KBB fair purchase (LE) $18,300",
+    "engine": "2.0L Dynamic Force + CVT",
+    "engine_evidence": "Factory fit: 2023 Corolla LE gas = 2.0L Dynamic Force + CVT",
+    "title_status": "clean-stated",
+    "title_evidence": "Seller states 'Titulo Limpio / Clean tittle'; cold A/C stated",
+    "verification_blockers": [
+      "Title clean stated at 45.3% under estimate — physically verify title brand, accident history and the 95,000-mi odometer before any deposit",
+      "CVT service history at 95,000 mi",
+      "Seller has 132 reviews — confirm private sale, no dealer fees",
+      "Listed 4 days ago — verify still available"
+    ],
+    "first_seen_at": "2026-12-24",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-24",
+        "price": 9850
+      }
+    ],
+    "estimate_components": [
+      {
+        "provider": "AutoDealersHub",
+        "figure": 16995,
+        "figure_type": "average-asking",
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "CarMax",
+        "figure": 17998,
+        "figure_type": "comparable-asking",
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "KBB",
+        "figure": 18300,
+        "figure_type": "fair-purchase",
+        "date": "2026-12-24"
       }
     ],
     "estimate_confidence": "Medium",
-    "estimate_confidence_reason": "Multi-source same-day estimate (4 figures, 4 providers, same trim) but the KBB figure is a national typical-mileage Fair Purchase Price, not matched to 80,000 mi, and no CarMax figure obtained. Estimate carried from 2026-12-07 (prior cycle), re-verified live Dec 17, 2026.",
-    "estimate_carmax_note": "No CarMax figure — no CarMax comparable obtained for this record.",
+    "estimate_confidence_reason": "3 providers, same cycle, CarMax mileage-matched, but the AutoDealersHub input is an all-trim mileage-band proxy and KBB is typical-mileage, so the High bar is not met.",
+    "estimate_carmax_note": "CarMax figure included: $17,998 comparable asking price (LE, 91,451 mi, sold) — an asking price, not a CarMax offer.",
     "listing_source": "Facebook Marketplace",
-    "negotiation_notes": "Asking $7,400 is 46.7% under the $13,894 estimate — move fast and verify paperwork first rather than grinding on price. Price already cut $7,900 -> $7,400; listed a week ago, so further room may be limited. Resolve the 80,000 vs 88,000 mi conflict with an odometer photo or service records before offering. At PPI, check for 2.0L EcoBoost coolant-intrusion signs (coolant level, cold-start misfire) and confirm the title is clean in hand.",
-    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2019%20Ford%20Fusion%20Titanium%20Energi%2C%20front%202.29.20.jpg?width=640",
-    "representative_image_source": "Wikimedia Commons — 2017–2020 Ford Fusion (facelift) (File: 2019 Ford Fusion Titanium Energi, front 2.29.20.jpg)"
+    "negotiation_notes": "Priced $8,148 under the $17,998 estimate (45.3% under) with a clean title stated — the deepest clean-title-stated discount among the fresh finds, which is itself a reason to verify physically: title brand in hand, accident history, and the 95,000-mile odometer before any deposit. If paperwork checks out, move fast and do not haggle the price up by delay.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Toyota%20Corolla%20LE%20in%20Classic%20Silver%20Metallic%2C%20front%20right.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2024 Toyota Corolla LE sedan (E210 facelift, same as 2023) (File: 2024 Toyota Corolla LE in Classic Silver Metallic, front right.jpg)"
   },
   {
     "url": "https://www.facebook.com/marketplace/item/1462514298775453/",
@@ -178,7 +325,7 @@
     "deal_flag": true,
     "pref_score": 2,
     "meets_criteria": true,
-    "notes": "NEW 2026-12-09: IN FRAME and meets all must-haves: 2023 Malibu LT, $9,200, 78,000 mi, listed 3 days ago, 2 owners, paid off, backup camera + Android Auto seller-stated, cash only. Same-day estimate $16,271 (median of KBB 1LT Fair Purchase $15,650, CarGurus 2023 Houston average asking $16,092, CarScout 2023 LT average asking $17,106, vinassessment 2023 LT 1LT typical market $16,450 at 75,041 mi) — 43.5% under, deal_flag true. Grade A: base A from the >=25% gap, reliability 3 −1, private seller +1; A+ not reached (reliability 3, not 5; miles over 75,000). STANDOUT: grade A with all must-haves confirmed. White/black, same templated description as the seller's rebuilt-title 2022 LT and as Olawunmi Ade's 2023 LT — the three Katy Malibus share one template. Seller Mohlas McAdams, joined 2009, 34 reviews. RE-VERIFIED 2026-12-09: live, unchanged at $9,200 / 78,000 mi. RE-VERIFIED 2026-12-17: live, unchanged at $9,200 / 78,000 mi.",
+    "notes": "NEW 2026-12-09: IN FRAME and meets all must-haves: 2023 Malibu LT, $9,200, 78,000 mi, listed 3 days ago, 2 owners, paid off, backup camera + Android Auto seller-stated, cash only. Same-day estimate $16,271 (median of KBB 1LT Fair Purchase $15,650, CarGurus 2023 Houston average asking $16,092, CarScout 2023 LT average asking $17,106, vinassessment 2023 LT 1LT typical market $16,450 at 75,041 mi) — 43.5% under, deal_flag true. Grade A: base A from the >=25% gap, reliability 3 −1, private seller +1; A+ not reached (reliability 3, not 5; miles over 75,000). STANDOUT: grade A with all must-haves confirmed. White/black, same templated description as the seller's rebuilt-title 2022 LT and as Olawunmi Ade's 2023 LT — the three Katy Malibus share one template. Seller Mohlas McAdams, joined 2009, 34 reviews. RE-VERIFIED 2026-12-09: live, unchanged at $9,200 / 78,000 mi. RE-VERIFIED 2026-12-17: live, unchanged at $9,200 / 78,000 mi. RE-VERIFIED 2026-12-24: live, unchanged at $9,200 / 78,000 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -196,8 +343,8 @@
       "Seller also lists a rebuilt-title 2022 Malibu LT in Katy with the same templated description — small-lot pattern; confirm this is a separate car and verify the title in person"
     ],
     "first_seen_at": "2026-12-09",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -233,13 +380,90 @@
         "provider": "vinassessment"
       }
     ],
-    "estimate_confidence": "Medium",
-    "estimate_confidence_reason": "Four same-cycle LT figures from four providers; the CarGurus Houston figure is a model-wide average (one proxy input); no CarMax figure. Estimate carried from 2026-12-09 (prior cycle), re-verified live Dec 17, 2026.",
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Four same-cycle LT figures from four providers; the CarGurus Houston figure is a model-wide average (one proxy input); no CarMax figure. Estimate carried from 2026-12-09 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "No CarMax figure — no CarMax comparable obtained for this record.",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "Priced $7,071 under the $16,271 estimate (43.5% under) at 78,000 miles — move fast, but verify paperwork first: get the rearview-camera recall 26V212000 remedy proof by VIN, and verify the physical title (paid off only). This is a distinct car from the $9,500 LT in Katy — different miles, price and seller — so compare the two on the recall paperwork, not the price.",
     "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chevrolet%20Malibu%20LT%20%28IX%2C%20Facelift%29%20%E2%80%93%20f%2030092022.jpg?width=640",
     "representative_image_source": "Wikimedia Commons — 2019–2025 Chevrolet Malibu (facelift) (File: Chevrolet Malibu LT (IX, Facelift) – f 30092022.jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/2178877369641181/",
+    "year": 2024,
+    "make": "Hyundai",
+    "model": "Elantra",
+    "trim": "SEL Sedan 4D",
+    "price": 10900,
+    "mileage": 70979,
+    "location": "Houston, TX",
+    "seller": "Oscar Escobar (private seller, Facebook Marketplace; joined 2023)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 3,
+    "market_value_estimate": 18998,
+    "discount_pct": 42.6,
+    "deal_flag": true,
+    "pref_score": 2,
+    "meets_criteria": true,
+    "notes": "NEW FIND 2026-12-24 (Thursday fresh sweep, Elantra screen): 2024 Elantra SEL, $10,900, 70,979 mi, Houston, private, clear history only, listed 9 weeks ago (search-results price was stale at $13,900; live detail $10,900). Same-day estimate $18,998 (median of KBB SEL fair purchase $17,750, CarMax comparable SEL 63k mi $18,998, Ridekick SEL typical asking $19,222) — 42.6% under. Grade A: base A, reliability 3 -1, private seller +1. CN7 reliability 3/5; AA + camera standard on all CN7 trims. CAUTION: no clean-title statement at this discount — title/accident/odometer verification is the whole ballgame.",
+    "body_type": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "private",
+    "grade": "A",
+    "estimate_sources": "KBB fair purchase (SEL) $17,750; CarMax comparable SEL 63k mi $18,998; Ridekick SEL typical asking $19,222",
+    "engine": "2.0L Nu MPI I4",
+    "engine_evidence": "Factory fit: 2024 Elantra SEL gas = 2.0L Nu MPI (hybrid is a separate trim line)",
+    "title_status": "clear-history-only",
+    "title_evidence": "FB shows clear history / no significant damage; no clean-title statement in the listing (opened live 2026-12-24)",
+    "verification_blockers": [
+      "Title brand unstated (clear history only) at 42.6% under estimate — clean title in hand + VIN checks before any deposit",
+      "70,979 mi is high for a 2024 — verify odometer and service history; estimate inputs are at lower/typical mileage",
+      "Camera recall 24V879 + pretensioner 22V354 closures by VIN; key-start theft gate check",
+      "Listed 9 weeks — verify still available and why unsold"
+    ],
+    "first_seen_at": "2026-12-24",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-24",
+        "price": 10900
+      }
+    ],
+    "estimate_components": [
+      {
+        "provider": "KBB",
+        "figure": 17750,
+        "figure_type": "fair-purchase",
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "CarMax",
+        "figure": 18998,
+        "figure_type": "comparable-asking",
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "Ridekick",
+        "figure": 19222,
+        "figure_type": "average-asking",
+        "date": "2026-12-24"
+      }
+    ],
+    "estimate_confidence": "Medium",
+    "estimate_confidence_reason": "Same trim, 3 providers, same cycle, but KBB/Ridekick are typical-mileage and the CarMax comparable has ~8k fewer miles (70,979 mi is high for a 2024), so the High bar is not met.",
+    "estimate_carmax_note": "CarMax figure included: $18,998 comparable asking price (SEL, 63k mi) — an asking price, not a CarMax offer; mileage-mismatched, so it likely overstates this car value.",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $8,098 under the $18,998 estimate (42.6% under) with only \"clear history\" stated and no clean-title statement, listed 9 weeks — title brand, accident history and odometer verification come before any offer or deposit; 70,979 miles is high for a 2024 and the estimate inputs are at lower/typical mileage, so treat the gap as an upper bound. If the title is clean, the nine-week age is leverage.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyundai%20Avante%20Inspiration%20CN7%20PE%20Cyber%20Gray%20Metallic%20%28front%29.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — Hyundai Elantra/Avante (CN7 facelift) front (File: Hyundai Avante Inspiration CN7 PE Cyber Gray Metallic (front).jpg)"
   },
   {
     "url": "https://www.facebook.com/marketplace/item/1420373019637972/",
@@ -261,7 +485,7 @@
     "deal_flag": true,
     "pref_score": 2,
     "meets_criteria": true,
-    "notes": "NEW FIND 2026-12-17 (Thursday fresh sweep, Forte screen): 2023 Forte LX, $9,900, 53,015 mi, Houston, private, clean title stated, clear history, listed 8 weeks ago. Same-day estimate $16,998 (median of KBB LX fair purchase $15,150, CarMax comparable LXS 53,650 mi $16,998, Ridekick LX typical asking $17,082) — 41.8% under. Grade A: base A, mileage <=60,000 +1, private seller +1, capped below A+ (reliability 3.5, not 5). Wireless AA standard on 2023 LX; camera standard.",
+    "notes": "NEW FIND 2026-12-17 (Thursday fresh sweep, Forte screen): 2023 Forte LX, $9,900, 53,015 mi, Houston, private, clean title stated, clear history, listed 8 weeks ago. Same-day estimate $16,998 (median of KBB LX fair purchase $15,150, CarMax comparable LXS 53,650 mi $16,998, Ridekick LX typical asking $17,082) — 41.8% under. Grade A: base A, mileage <=60,000 +1, private seller +1, capped below A+ (reliability 3.5, not 5). Wireless AA standard on 2023 LX; camera standard. RE-VERIFIED 2026-12-24: live, unchanged at $9,900 / 53,015 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -279,8 +503,8 @@
       "Listed 8 weeks at a strong price — verify still available and why unsold"
     ],
     "first_seen_at": "2026-12-17",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -311,7 +535,7 @@
       }
     ],
     "estimate_confidence": "Medium",
-    "estimate_confidence_reason": "Multi-source same-day; CarMax input is LXS proxy trim at matching mileage, KBB/Ridekick typical-mileage.",
+    "estimate_confidence_reason": "Multi-source same-day; CarMax input is LXS proxy trim at matching mileage, KBB/Ridekick typical-mileage. Estimate from Dec 17, 2026 (prior cycle), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "CarMax figure IS included: $16,998 comparable asking price (LXS, 53,650 mi) — an asking price, not an offer.",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "Priced $7,098 under the $16,998 estimate (41.8% under) with a clean title stated at 53,015 miles — move fast and verify paperwork rather than haggling hard. Confirm the LX trim by VIN (the estimate uses an LXS comparable) and run the ABS/HECU fire-recall check.",
@@ -338,7 +562,7 @@
     "deal_flag": true,
     "pref_score": 2,
     "meets_criteria": true,
-    "notes": "NEW 2026-12-09: IN FRAME and meets all must-haves: 2023 Malibu LT, $9,500, 77,528 mi, listed a week ago, 1 owner, paid off, backup camera + Android Auto seller-stated, cash only. Same-day estimate $16,271 (median of KBB 1LT Fair Purchase $15,650, CarGurus 2023 Houston average asking $16,092, CarScout 2023 LT average asking $17,106, vinassessment 2023 LT 1LT typical market $16,450 at 75,041 mi) — 41.6% under, deal_flag true. Grade A: base A from the >=25% gap, reliability 3 −1, private seller +1; A+ not reached (reliability 3, not 5; miles over 75,000). STANDOUT: grade A with all must-haves confirmed. (The 'limited LT' in the listing title is a mislabel — there is no 2023 Malibu Limited; this is a standard LT.) Seller Olawunmi Ade, joined 2009, very responsive. RE-VERIFIED 2026-12-09: live, unchanged at $9,500 / 77,528 mi. RE-VERIFIED 2026-12-17: live, unchanged at $9,500 / 77,528 mi.",
+    "notes": "NEW 2026-12-09: IN FRAME and meets all must-haves: 2023 Malibu LT, $9,500, 77,528 mi, listed a week ago, 1 owner, paid off, backup camera + Android Auto seller-stated, cash only. Same-day estimate $16,271 (median of KBB 1LT Fair Purchase $15,650, CarGurus 2023 Houston average asking $16,092, CarScout 2023 LT average asking $17,106, vinassessment 2023 LT 1LT typical market $16,450 at 75,041 mi) — 41.6% under, deal_flag true. Grade A: base A from the >=25% gap, reliability 3 −1, private seller +1; A+ not reached (reliability 3, not 5; miles over 75,000). STANDOUT: grade A with all must-haves confirmed. (The 'limited LT' in the listing title is a mislabel — there is no 2023 Malibu Limited; this is a standard LT.) Seller Olawunmi Ade, joined 2009, very responsive. RE-VERIFIED 2026-12-09: live, unchanged at $9,500 / 77,528 mi. RE-VERIFIED 2026-12-17: live, unchanged at $9,500 / 77,528 mi. RE-VERIFIED 2026-12-24: live, unchanged at $9,500 / 77,528 mi. NOTE 2026-12-24: a fresh listing (1587468292884002, 2023 Malibu LT, $9,850, same 77,528 mi, Katy) may be a duplicate of this car — this board record is canonical; the fresh listing is held, not shipped.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -353,11 +577,12 @@
       "Rearview-camera recall 26V212000 / GM N262551720 (2023–2025) — BLOCKER until remedied on the VIN (the gate feature itself is the recalled part)",
       "Title brand unstated beyond 'paid off' — verify the physical title before money moves",
       "CVT test-drive check: shudder/surge at 25–60 mph = walk (GM TSB MC-10212918)",
-      "Description template matches Mohlas McAdams's Katy Malibu listings — possibly the same small lot under a second account; verify the car and title in person"
+      "Description template matches Mohlas McAdams's Katy Malibu listings — possibly the same small lot under a second account; verify the car and title in person",
+      "Possible duplicate fresh listing at $9,850 with identical 77,528 mi in Katy — confirm which listing/seller is the real car"
     ],
     "first_seen_at": "2026-12-09",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -393,13 +618,471 @@
         "provider": "vinassessment"
       }
     ],
-    "estimate_confidence": "Medium",
-    "estimate_confidence_reason": "Four same-cycle LT figures from four providers; the CarGurus Houston figure is a model-wide average (one proxy input); no CarMax figure. Estimate carried from 2026-12-09 (prior cycle), re-verified live Dec 17, 2026.",
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Four same-cycle LT figures from four providers; the CarGurus Houston figure is a model-wide average (one proxy input); no CarMax figure. Estimate carried from 2026-12-09 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "No CarMax figure — no CarMax comparable obtained for this record.",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "Priced $6,771 under the $16,271 estimate (41.6% under) at 77,528 miles — move fast, but verify paperwork first: get the rearview-camera recall 26V212000 remedy proof by VIN, and verify the physical title (paid off only). This is a distinct car from the $9,200 LT in Katy — different miles, price and seller — so compare the two on the recall paperwork, not the price.",
     "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chevrolet%20Malibu%20LT%20%28IX%2C%20Facelift%29%20%E2%80%93%20f%2030092022.jpg?width=640",
     "representative_image_source": "Wikimedia Commons — 2019–2025 Chevrolet Malibu (facelift) (File: Chevrolet Malibu LT (IX, Facelift) – f 30092022.jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/1483718076637894/",
+    "year": 2024,
+    "make": "Toyota",
+    "model": "Corolla",
+    "trim": "LE Sedan 4D",
+    "price": 11800,
+    "mileage": 84000,
+    "location": "Houston, TX",
+    "seller": "Batz Santos (34 reviews, joined 2011)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 4,
+    "market_value_estimate": 19998,
+    "discount_pct": 41.0,
+    "deal_flag": true,
+    "pref_score": 3,
+    "meets_criteria": true,
+    "notes": "NEW FIND 2026-12-24 (Thursday fresh sweep, Corolla screen): 2024 Corolla LE, $11,800, 84,000 mi, Houston, private, paid off only, listed 51 minutes before capture. Same-day estimate $19,998 (median of KBB LE fair purchase $19,350, CarMax comparable LE 68,523 mi $19,998, Ridekick LE typical asking $21,216) — 41.0% under. Grade A: base A, reliability 4 neutral, private seller +1. AA + camera standard on 2021+ Corolla. CAUTION: paid off is not a clean-title statement.",
+    "body_type": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "private",
+    "grade": "A",
+    "estimate_sources": "KBB fair purchase (LE) $19,350; CarMax comparable LE 68,523 mi $19,998; Ridekick LE typical asking $21,216",
+    "engine": "2.0L Dynamic Force + CVT",
+    "engine_evidence": "Factory fit: 2024 Corolla LE gas = 2.0L Dynamic Force + CVT",
+    "title_status": "paid-off-only",
+    "title_evidence": "FB shows paid off; no clean-title statement in the listing (opened live 2026-12-24)",
+    "verification_blockers": [
+      "Title brand unstated beyond paid off — clean title in hand, lien release and name match before any deposit",
+      "84,000 mi is high for a 2024 — verify odometer, accident history and CVT service history",
+      "Estimate inputs are all at lower mileage — treat the 41.0% discount as an upper bound",
+      "Listed under an hour at capture — verify the car exists and is still available"
+    ],
+    "first_seen_at": "2026-12-24",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-24",
+        "price": 11800
+      }
+    ],
+    "estimate_components": [
+      {
+        "provider": "KBB",
+        "figure": 19350,
+        "figure_type": "fair-purchase",
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "CarMax",
+        "figure": 19998,
+        "figure_type": "comparable-asking",
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "Ridekick",
+        "figure": 21216,
+        "figure_type": "average-asking",
+        "date": "2026-12-24"
+      }
+    ],
+    "estimate_confidence": "Medium",
+    "estimate_confidence_reason": "Same trim, 3 providers, same cycle, but every input is at lower/typical mileage than this 84,000-mi car, so the estimate (and discount) is an upper bound and the High bar is not met.",
+    "estimate_carmax_note": "CarMax figure included: $19,998 comparable asking price (LE, 68,523 mi) — an asking price, not a CarMax offer; mileage-mismatched.",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $8,198 under the $19,998 estimate (41.0% under), listed under an hour at capture, \"paid off\" only — that is not a clean-title statement. Verify title brand, lien release, accident history and odometer (84,000 miles is high for a 2024; every estimate input is at lower mileage, so the discount is an upper bound) before treating it as a bargain; if clean, it will not wait.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Toyota%20Corolla%20LE%20in%20Classic%20Silver%20Metallic%2C%20front%20right.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2024 Toyota Corolla LE sedan (E210 facelift, same as 2023) (File: 2024 Toyota Corolla LE in Classic Silver Metallic, front right.jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/1887199448941179/",
+    "year": 2023,
+    "make": "Kia",
+    "model": "Forte",
+    "trim": "LXS Sedan 4D",
+    "price": 10000,
+    "mileage": 55000,
+    "location": "Houston, TX",
+    "seller": "Jose Rangel (13 reviews, joined 2025)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 3.5,
+    "market_value_estimate": 16789,
+    "discount_pct": 40.4,
+    "deal_flag": true,
+    "pref_score": 2,
+    "meets_criteria": true,
+    "notes": "NEW FIND 2026-12-24 (Thursday fresh sweep, Forte screen): 2023 Forte LXS, $10,000, 55,000 mi, Houston, private, title unstated, listed 3 days ago. Same-day estimate $16,789 (median of KBB LXS fair purchase $15,600, Ridekick LXS typical asking $16,789, CarMax comparable LXS 54,583 mi $16,998) — 40.4% under. Grade A: base A, mileage <=60,000 +1, private seller +1, capped below A+ (reliability 3.5, not 5). Wireless AA standard on 2023 LXS; camera standard.",
+    "body_type": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "private",
+    "grade": "A",
+    "estimate_sources": "KBB fair purchase (LXS) $15,600; Ridekick LXS typical asking $16,789; CarMax comparable LXS 54,583 mi $16,998",
+    "engine": "2.0L Nu MPI I4",
+    "engine_evidence": "Factory fit: 2023 Forte LXS = 2.0L NA (turbo is GT only)",
+    "title_status": "unknown",
+    "title_evidence": "No title statement in the listing (opened live 2026-12-24)",
+    "verification_blockers": [
+      "Title brand completely unstated at 40.4% under estimate — a rebuilt/salvage title would explain the price and exclude the car; clean title in hand first",
+      "ABS/HECU fire-recall check by VIN",
+      "IVT behaviour on extended test drive + service history",
+      "Listed 3 days ago — verify still available"
+    ],
+    "first_seen_at": "2026-12-24",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-24",
+        "price": 10000
+      }
+    ],
+    "estimate_components": [
+      {
+        "provider": "KBB",
+        "figure": 15600,
+        "figure_type": "fair-purchase",
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "Ridekick",
+        "figure": 16789,
+        "figure_type": "average-asking",
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "CarMax",
+        "figure": 16998,
+        "figure_type": "comparable-asking",
+        "date": "2026-12-24"
+      }
+    ],
+    "estimate_confidence": "Medium",
+    "estimate_confidence_reason": "Same trim, 3 providers, same cycle, CarMax mileage-matched; KBB/Ridekick are typical-mileage inputs, so the High bar is not met.",
+    "estimate_carmax_note": "CarMax figure included: $16,998 comparable asking price (LXS, 54,583 mi) — an asking price, not a CarMax offer.",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $6,789 under the $16,789 estimate (40.4% under) at 55,000 miles, listed 3 days, title completely unknown — a rebuilt/salvage title would both explain the price and exclude the car, so title verification is the first and only first step; no deposit. Then the ABS/HECU fire-recall check by VIN. If the title is clean, move fast.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Kia%20Forte%20LXS%2C%20front%20right%2C%2009-12-2026.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2024 Kia Forte LXS sedan (BD facelift, same as 2022–2023) (File: 2024 Kia Forte LXS, front right, 09-12-2026.jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/1713207143651107/",
+    "year": 2020,
+    "make": "Ford",
+    "model": "Fusion",
+    "trim": "SEL Sedan 4D",
+    "price": 7900,
+    "mileage": 87000,
+    "location": "Houston, TX",
+    "seller": "Edgar David Olvera (20 reviews, joined 2009)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 3.5,
+    "market_value_estimate": 13200,
+    "discount_pct": 40.2,
+    "deal_flag": true,
+    "pref_score": 2,
+    "meets_criteria": true,
+    "notes": "NEW 2026-12-21, listed 2 days ago. Grade A: base A, rel 3.5 neutral, 87k neutral, private +1, A+ reserved (rel/miles). STANDOUT. RE-VERIFIED 2026-12-24: live, unchanged at $7,900 / 87,000 mi.",
+    "body_type": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "private",
+    "grade": "A",
+    "estimate_sources": "KBB Fair Market SEL, Ridekick SEL typical asking, CarGurus model average (same-day check 2026-12-21); no CarMax figure",
+    "engine": "2.0L EcoBoost I4 (SEL standard; not excluded 1.5L)",
+    "engine_evidence": "2020 Fusion SEL = 2.0L EcoBoost standard per Dec 7 staging precedent; SYNC 3 AA standard SEL, camera standard.",
+    "title_status": "clean-stated",
+    "title_evidence": "Seller: 'Clean Title $7900 obo'; structured paid off, clear history. Listed 2 days ago.",
+    "verification_blockers": [
+      "Verify clean title in hand and 2.0L engine (not 1.5L swap/trim mislabel) at viewing",
+      "2.0L EcoBoost coolant-intrusion check at PPI (coolant level, cold-start misfire)"
+    ],
+    "first_seen_at": "2026-12-21",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-21",
+        "price": 7900
+      }
+    ],
+    "estimate_components": [
+      {
+        "provider": "KBB 2020 Fusion SEL Fair Market",
+        "figure": 13200,
+        "figure_type": "fair-purchase",
+        "date": "2026-12-21"
+      },
+      {
+        "provider": "Ridekick 2020 Fusion SEL typical asking",
+        "figure": 14656,
+        "figure_type": "average-asking",
+        "date": "2026-12-21"
+      },
+      {
+        "provider": "CarGurus 2020 Fusion average price (model-wide)",
+        "figure": 12862,
+        "figure_type": "average-asking",
+        "date": "2026-12-21"
+      }
+    ],
+    "estimate_confidence": "Medium",
+    "estimate_confidence_reason": "Multi-source same-day; one model-wide average input.",
+    "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $5,300 under the $13,200 estimate (40.2% under) with a clean title stated — one of the few deep discounts with the title already claimed clean. Verify the physical title and the 2.0L engine (not the excluded 1.5L), then move fast rather than haggling hard; the coolant-intrusion check at PPI is the named risk.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2019%20Ford%20Fusion%20Titanium%20Energi%2C%20front%202.29.20.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2017–2020 Ford Fusion (facelift) (File: 2019 Ford Fusion Titanium Energi, front 2.29.20.jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/1435394211821570/",
+    "year": 2022,
+    "make": "Hyundai",
+    "model": "Elantra",
+    "trim": "Trim not stated",
+    "price": 9990,
+    "mileage": 70000,
+    "location": "Houston, TX",
+    "seller": "Leonardo Jose Silva Torres (18 reviews, joined 2011)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 3,
+    "market_value_estimate": 16380,
+    "discount_pct": 39.0,
+    "deal_flag": true,
+    "pref_score": 2,
+    "meets_criteria": true,
+    "notes": "NEW FIND 2026-12-24 (Thursday fresh sweep, Elantra screen): 2022 Elantra, trim unstated, $9,990, 70,000 mi, Houston, private, clean title stated, listed 14 weeks ago. Same-day proxy-trim estimate $16,380 (median of KBB SE fair purchase $14,100, Ridekick SE typical asking $16,380, CarMax comparable SE 44,552 mi $17,998) — 39.0% under, confidence Low. Grade A: base A, reliability 3 -1, private seller +1. AA standard on all CN7 trims, so the unstated trim does not block the must-have; camera standard.",
+    "body_type": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "private",
+    "grade": "A",
+    "estimate_sources": "KBB fair purchase (SE proxy) $14,100; Ridekick SE typical asking $16,380; CarMax comparable SE 44,552 mi $17,998",
+    "engine": "2.0L Nu MPI I4 (assumed gas)",
+    "engine_evidence": "Trim unstated; CN7 gas trims are 2.0L Nu MPI — confirm not Hybrid/N Line by VIN",
+    "title_status": "clean-stated",
+    "title_evidence": "Seller states 'Titulo limpio' (clean title); cash price stated",
+    "verification_blockers": [
+      "Trim unstated — establish SE/SEL/Limited (estimate is SE-proxy) and confirm gas 2.0L, not Hybrid",
+      "Title clean stated — verify the physical title, accident history and odometer before money moves",
+      "Camera recall 24V879 + pretensioner 22V354 closures by VIN; key-start theft gate check",
+      "Listed 14 weeks — verify still available and why unsold"
+    ],
+    "first_seen_at": "2026-12-24",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-24",
+        "price": 9990
+      }
+    ],
+    "estimate_components": [
+      {
+        "provider": "KBB",
+        "figure": 14100,
+        "figure_type": "fair-purchase",
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "Ridekick",
+        "figure": 16380,
+        "figure_type": "average-asking",
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "CarMax",
+        "figure": 17998,
+        "figure_type": "comparable-asking",
+        "date": "2026-12-24"
+      }
+    ],
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Trim unstated, proxy-trim (SE) estimate per METHOD, and the CarMax comparable is mileage-mismatched; if the car is SEL the true estimate is higher (KBB SEL $15,150, Ridekick SEL $16,658).",
+    "estimate_carmax_note": "CarMax figure included: $17,998 comparable asking price (SE, 44,552 mi, sold) — an asking price, not a CarMax offer; it is the high input and mileage-mismatched.",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $6,390 under a proxy-trim (SE) estimate (39.0% under) with a clean title stated, listed 14 weeks — confirm the trim first (it moves the estimate; SEL would make the gap bigger), then verify the physical title, accident history and odometer despite the clean-title claim. The 14-week listing age is the negotiation lever.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2021%20Hyundai%20Elantra%20Limited%20in%20Quartz%20White%2C%20front%20right.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2021–2023 Hyundai Elantra (File: 2021 Hyundai Elantra Limited in Quartz White, front right.jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/1728540165093396/",
+    "year": 2022,
+    "make": "Chevrolet",
+    "model": "Malibu",
+    "trim": "LS Sedan 4D",
+    "price": 8799,
+    "mileage": 72700,
+    "location": "Houston, TX",
+    "seller": "Zaid Alyafi (8 reviews, highly rated)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 3,
+    "market_value_estimate": 14150,
+    "discount_pct": 37.8,
+    "deal_flag": true,
+    "pref_score": 2,
+    "meets_criteria": true,
+    "notes": "NEW 2026-12-23. Grade A economics: base A (37.8% under), rel 3 -1, 72.7k neutral, private +1. Malibu lower-preference + 17-week listing age = verify before trusting; not headline while Corolla standouts exist. RE-VERIFIED 2026-12-24: live, unchanged at $8,799 / 72,700 mi.",
+    "body_type": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "private",
+    "grade": "A",
+    "estimate_sources": "KBB 2022 Malibu LS/LT Fair Purchase, CarGurus Houston average (same-day check 2026-12-23); no CarMax figure",
+    "engine": "1.5L turbo + CVT (factory fit, 2022 Malibu LS)",
+    "engine_evidence": "Wireless AA standard all trims 2021+; camera standard.",
+    "title_status": "clean-stated",
+    "title_evidence": "Seller: 'Clean title sedan', 'Title Status: Clean', records available, clear history. Listed 17 weeks ago; SRP $8,799 was $9,999, description still says $9,999 OBO (stale text).",
+    "verification_blockers": [
+      "Listed 17 weeks at deep discount — why unsold? History report + PPI essential",
+      "Confirm $8,799 is current cash price (description says $9,999)",
+      "Verify clean title/name/lien; 1.5T/CVT history"
+    ],
+    "first_seen_at": "2026-12-23",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-23",
+        "price": 8799
+      }
+    ],
+    "estimate_components": [
+      {
+        "date": "2026-12-23",
+        "figure": 13450,
+        "figure_type": "fair-purchase",
+        "provider": "KBB 2022 Malibu LS Fair Purchase Price"
+      },
+      {
+        "date": "2026-12-23",
+        "figure": 14150,
+        "figure_type": "fair-purchase",
+        "provider": "KBB 2022 Malibu LT Fair Purchase Price (proxy)"
+      },
+      {
+        "date": "2026-12-23",
+        "figure": 15493,
+        "figure_type": "average-asking",
+        "provider": "CarGurus 2022 Malibu Houston average price"
+      }
+    ],
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Multi-source same-day; one proxy-trim and one model-wide input; listed 17 weeks. Confidence Low: two proxy inputs (LT proxy figure is the median + model-wide CarGurus).",
+    "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $5,351 under the $14,150 estimate (37.8% under) with a clean title stated — but listed 17 weeks, and the description still says $9,999 OBO against the $8,799 asking. Confirm $8,799 is the current cash price, ask why it is still here after 17 weeks, and require the history report + PPI before trusting the discount. Malibu lower-preference.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chevrolet%20Malibu%20LT%20%28IX%2C%20Facelift%29%20%E2%80%93%20f%2030092022.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2019–2025 Chevrolet Malibu (facelift) (File: Chevrolet Malibu LT (IX, Facelift) – f 30092022.jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/1216517880707834/",
+    "year": 2024,
+    "make": "Toyota",
+    "model": "Corolla",
+    "trim": "LE Sedan 4D",
+    "price": 12450,
+    "mileage": 48000,
+    "location": "Katy, TX",
+    "seller": "Miguel Aldana (47 reviews, highly rated, joined 2013)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 4,
+    "market_value_estimate": 19350,
+    "discount_pct": 35.7,
+    "deal_flag": true,
+    "pref_score": 4,
+    "meets_criteria": true,
+    "notes": "NEW 2026-12-23. Grade A: base A (>=25% under), rel 4 neutral, 48k +1, private +1; A+ reserved (rel not 5). STANDOUT — must-haves confirmed by matrix, title in hand; verify title brand first. Same-sweep cross-check: 2024 Corolla LE $14,700 Houston SRP, 2022 LE $13,000/39k staged today. RE-VERIFIED 2026-12-24: live, unchanged at $12,450 / 48,000 mi.",
+    "body_type": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "private",
+    "grade": "A",
+    "estimate_sources": "KBB 2024 Corolla LE Fair Purchase/resale, CarResaleValue LE typical asking (same-day check 2026-12-23); no CarMax figure",
+    "engine": "2.0L Dynamic Force + CVT (factory fit, 2024 Corolla LE gas)",
+    "engine_evidence": "AA standard all Corolla sedan trims 2021+ (expert matrix); reverse camera standard. Seller states LE, 48k, title in hand.",
+    "title_status": "clear-history-only",
+    "title_evidence": "Seller: 'TITLE IN HAND'; structured 1 owner, paid off, clear history, no significant damage. Title brand (clean) not explicitly stated. Listed 4 days ago.",
+    "verification_blockers": [
+      "Title brand not explicitly stated clean — verify physical title, name match, no lien before any visit",
+      "Why priced ~36% under estimate — accident/condition history report + PPI",
+      "CVT service history"
+    ],
+    "first_seen_at": "2026-12-23",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-23",
+        "price": 12450
+      }
+    ],
+    "estimate_components": [
+      {
+        "date": "2026-12-23",
+        "figure": 17650,
+        "figure_type": "resale",
+        "provider": "KBB 2024 Corolla LE resale value"
+      },
+      {
+        "date": "2026-12-23",
+        "figure": 19350,
+        "figure_type": "fair-purchase",
+        "provider": "KBB 2024 Corolla LE Fair Purchase Price"
+      },
+      {
+        "date": "2026-12-23",
+        "figure": 20900,
+        "figure_type": "average-asking",
+        "provider": "CarResaleValue 2024 Corolla LE typical asking"
+      }
+    ],
+    "estimate_confidence": "Medium",
+    "estimate_confidence_reason": "Multi-source same-day; KBB figures typical-mileage, CarResaleValue asking-based.",
+    "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $6,900 under the $19,350 estimate (35.7% under) at 48,000 miles, title in hand but the brand not stated clean — the first question is the title brand and lien status, from home, before travelling to Katy. If clean, move fast; ask for CVT service history and why a 2024 Corolla is priced this far under estimate.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Toyota%20Corolla%20LE%20in%20Classic%20Silver%20Metallic%2C%20front%20right.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2024 Toyota Corolla LE sedan (E210 facelift, same as 2023) (File: 2024 Toyota Corolla LE in Classic Silver Metallic, front right.jpg)"
   },
   {
     "url": "https://www.facebook.com/marketplace/item/1764115951360715/",
@@ -421,7 +1104,7 @@
     "deal_flag": true,
     "pref_score": 2,
     "meets_criteria": true,
-    "notes": "Must-haves PARTLY confirmed — AA confirmed by the expert-guide matrix (Malibu RS is above LS, 2017-20); reverse camera unstated by the seller, so NOT confirmed. Grade capped at C+ until the camera is confirmed, so no same-day estimate check. Minimal description ('81K miles / Sound system (without sound system $8000) / runs good'); seller says 'need gone asap' — urgent-sale language, verify in person. No title statement. Listed 2 weeks ago. Re-verified live Nov 18, 2026 at $8,500 / 81,000 mi. Fresh estimate $13,150 (median of the provider figures in estimate_components) — 35.4% under, grade C+. Re-verified live 2026-11-19 at $8500 / 81,000 mi. FLAG parent: reverse camera still seller-unstated (description: '81K miles, Sound system, runs good'); 2020 car — federal May-2018 rule basis available. Estimate carried from Nov 18, 2026 (price unchanged; re-verified live Nov 19, 2026). Estimate carried from Nov 19, 2026 (price unchanged; re-verified live Nov 26, 2026). UPDATE 2026-12-03: listing now says \"Sound system (without sound system $8000)\" and cites an urgent sale (\"need gone asap\"); price and mileage unchanged, re-verified live Dec 3, 2026. Estimate carried from Nov 26, 2026 (price unchanged; re-verified live Dec 3, 2026). RE-VERIFIED 2026-12-09: live, unchanged at $8,500 / 81,000 mi (81K in the description). Estimate carried from 2026-11-18 (price unchanged; re-verified live Dec 9, 2026). RE-VERIFIED 2026-12-17: live, unchanged at $8,500 / 81,000 mi.",
+    "notes": "Must-haves PARTLY confirmed — AA confirmed by the expert-guide matrix (Malibu RS is above LS, 2017-20); reverse camera unstated by the seller, so NOT confirmed. Grade capped at C+ until the camera is confirmed, so no same-day estimate check. Minimal description ('81K miles / Sound system (without sound system $8000) / runs good'); seller says 'need gone asap' — urgent-sale language, verify in person. No title statement. Listed 2 weeks ago. Re-verified live Nov 18, 2026 at $8,500 / 81,000 mi. Fresh estimate $13,150 (median of the provider figures in estimate_components) — 35.4% under, grade C+. Re-verified live 2026-11-19 at $8500 / 81,000 mi. FLAG parent: reverse camera still seller-unstated (description: '81K miles, Sound system, runs good'); 2020 car — federal May-2018 rule basis available. Estimate carried from Nov 18, 2026 (price unchanged; re-verified live Nov 19, 2026). Estimate carried from Nov 19, 2026 (price unchanged; re-verified live Nov 26, 2026). UPDATE 2026-12-03: listing now says \"Sound system (without sound system $8000)\" and cites an urgent sale (\"need gone asap\"); price and mileage unchanged, re-verified live Dec 3, 2026. Estimate carried from Nov 26, 2026 (price unchanged; re-verified live Dec 3, 2026). RE-VERIFIED 2026-12-09: live, unchanged at $8,500 / 81,000 mi (81K in the description). Estimate carried from 2026-11-18 (price unchanged; re-verified live Dec 9, 2026). RE-VERIFIED 2026-12-17: live, unchanged at $8,500 / 81,000 mi. RE-VERIFIED 2026-12-24: live, unchanged at $8,500 / 81,000 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -439,8 +1122,8 @@
       "Seller cites an urgent sale (\"need gone asap\") and prices the car $500 lower without the sound system — confirm availability and what is included before travelling"
     ],
     "first_seen_at": "2026-11-18",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -471,12 +1154,170 @@
       }
     ],
     "estimate_confidence": "Low",
-    "estimate_confidence_reason": "The 2020 Malibu LT figure set is used as a proxy for this RS at higher mileage. The grade is capped regardless — the camera is unconfirmed. Carried from Nov 19, 2026 (prior cycle); price unchanged, re-verified live Nov 26, 2026. Carried from 2026-11-18 (two+ cycles old); price unchanged, re-verified live Dec 3, 2026. Carried from 2026-11-18 (two+ cycles old); price unchanged, re-verified live Dec 9, 2026.",
+    "estimate_confidence_reason": "The 2020 Malibu LT figure set is used as a proxy for this RS at higher mileage. The grade is capped regardless — the camera is unconfirmed. Estimate carried from 2026-11-18 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "No CarMax figure is included in this estimate.",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "Urgent-sale language ('need gone asap') is leverage — but the price games ($8,500 with the sound system, $8,000 without) say verify everything in person. Camera is unconfirmed and the title brand is unstated: both checks come before an offer.",
     "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chevrolet%20Malibu%20LT%20%28IX%2C%20Facelift%29%20%E2%80%93%20f%2030092022.jpg?width=640",
     "representative_image_source": "Wikimedia Commons — 2019–2025 Chevrolet Malibu (facelift) (File: Chevrolet Malibu LT (IX, Facelift) – f 30092022.jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/1687799912930903/",
+    "year": 2017,
+    "make": "Honda",
+    "model": "Accord",
+    "trim": "EX Sedan 4D",
+    "price": 10000,
+    "mileage": 80502,
+    "location": "Sugar Land, TX",
+    "seller": "Marlett Marlett (private seller, Facebook Marketplace; joined 2026)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 4,
+    "market_value_estimate": 15329,
+    "discount_pct": 34.8,
+    "deal_flag": true,
+    "pref_score": 2,
+    "meets_criteria": true,
+    "notes": "NEW FIND 2026-12-24 (Thursday fresh sweep, Accord screen): 2017 Accord EX sedan, $10,000, 80,502 mi, Sugar Land, private, 1 owner, paid off only, listed 3 weeks ago. Same-day estimate $15,329 (median of KBB EX fair purchase $13,750, Ridekick EX typical asking $15,329, CarMax comparable EX 89,868 mi $17,998) — 34.8% under. Grade A: base A, reliability 4 neutral, private seller +1. 2.4L EX is the pursue dossier car; AA + camera on EX. CAUTION: title unknown at this discount.",
+    "body_type": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "private",
+    "grade": "A",
+    "estimate_sources": "KBB fair purchase (EX) $13,750; Ridekick EX typical asking $15,329; CarMax comparable EX 89,868 mi $17,998",
+    "engine": "2.4L Earth Dreams I4",
+    "engine_evidence": "Factory fit: 2017 Accord EX sedan = 2.4L NA (pursue dossier; V6 is EX-L V6/Touring)",
+    "title_status": "paid-off-only",
+    "title_evidence": "FB shows 1 owner, paid off; no clean-title statement in the listing (opened live 2026-12-24)",
+    "verification_blockers": [
+      "Title brand unstated beyond paid off — clean TX title in seller name, VIN/odometer and accident history before any deposit",
+      "Starter, CVT behaviour and A/C checks at PPI (2017 Accord EX named checks)",
+      "Seller joined Facebook 2026, listed 3 weeks — verify ownership/existence in person, no deposit",
+      "Confirm EX trim by VIN (AA is EX-and-above on this generation)"
+    ],
+    "first_seen_at": "2026-12-24",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-24",
+        "price": 10000
+      }
+    ],
+    "estimate_components": [
+      {
+        "provider": "KBB",
+        "figure": 13750,
+        "figure_type": "fair-purchase",
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "Ridekick",
+        "figure": 15329,
+        "figure_type": "average-asking",
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "CarMax",
+        "figure": 17998,
+        "figure_type": "comparable-asking",
+        "date": "2026-12-24"
+      }
+    ],
+    "estimate_confidence": "Medium",
+    "estimate_confidence_reason": "3 providers/same cycle/same trim, but KBB/Ridekick are typical-mileage inputs (80.5k is low for a 2017, so if anything they understate) and the CarMax comparable has ~9k more miles; High bar not met.",
+    "estimate_carmax_note": "CarMax figure included: $17,998 comparable asking price (EX, 89,868 mi) — an asking price, not a CarMax offer.",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $5,329 under the $15,329 estimate (34.8% under), title unknown (\"paid off\" only, seller joined 2026, listed 3 weeks) — verify a clean TX title in the seller name, VIN/odometer and accident history before headlining it; the discount is only real if the title is. Then starter/CVT/A/C checks at PPI on the 2.4L EX.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2017%20GAC-Honda%20Accord%20%28front%29.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2017 Honda Accord sedan (9th-gen facelift), China-market GAC-Honda (File: 2017 GAC-Honda Accord (front).jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/1482906480575401/",
+    "year": 2021,
+    "make": "Hyundai",
+    "model": "Elantra",
+    "trim": "Trim not stated",
+    "price": 9800,
+    "mileage": 77223,
+    "location": "Houston, TX",
+    "seller": "Olufemi Adeola Odubanjo (20 reviews, joined 2007)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 3,
+    "market_value_estimate": 14580,
+    "discount_pct": 32.8,
+    "deal_flag": true,
+    "pref_score": 2,
+    "meets_criteria": true,
+    "notes": "NEW FIND 2026-12-17 (Thursday fresh sweep, Elantra screen): 2021 Elantra, trim unstated, $11,500, 77,223 mi, Houston, private, listed 17 hours ago, backup camera stated. Same-day proxy-trim estimate $14,580 (median of KBB SE fair purchase $13,750, Ridekick SE typical asking $14,580, CarMax comparable SE 86k mi $15,998) — 21.1% under, confidence Low. Grade B+: base B+, reliability 3 -1, private seller +1. AA standard on all CN7 trims, so the unstated trim does not block the must-have; camera standard. RE-VERIFIED 2026-12-24: live, price cut $11,500 -> $9,800 (77,223 mi); discount recomputed against the carried $14,580 estimate.",
+    "body_type": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "private",
+    "grade": "A",
+    "estimate_sources": "KBB fair purchase (SE proxy trim), Ridekick SE typical asking, CarMax comparable asking (SE, 86k mi)",
+    "engine": "2.0L Nu MPI I4 (assumed gas)",
+    "engine_evidence": "Trim unstated; CN7 gas trims are 2.0L Nu MPI — confirm not Hybrid/N Line by VIN",
+    "title_status": "unknown",
+    "title_evidence": "No title statement in the listing (opened live 2026-12-17)",
+    "verification_blockers": [
+      "Trim unstated — establish SE/SEL/Limited (estimate is SE-proxy) and confirm gas 2.0L, not Hybrid",
+      "Title brand unstated — clean title in hand before any deposit",
+      "Camera recall 24V879 + pretensioner 22V354 closures by VIN; key-start theft gate check",
+      "Listed 17 hours ago — verify still available"
+    ],
+    "first_seen_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-17",
+        "price": 11500
+      },
+      {
+        "date": "2026-12-24",
+        "price": 9800
+      }
+    ],
+    "estimate_components": [
+      {
+        "provider": "KBB",
+        "figure": 13750,
+        "figure_type": "fair-purchase",
+        "date": "2026-12-17"
+      },
+      {
+        "provider": "Ridekick",
+        "figure": 14580,
+        "figure_type": "average-asking",
+        "date": "2026-12-17"
+      },
+      {
+        "provider": "CarMax",
+        "figure": 15998,
+        "figure_type": "comparable-asking",
+        "date": "2026-12-17"
+      }
+    ],
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Trim unstated — proxy-trim (SE) estimate; if SEL/Limited the true estimate is higher. Estimate from Dec 17, 2026 (prior cycle), re-verified live Dec 24, 2026.",
+    "estimate_carmax_note": "CarMax figure IS included: $15,998 comparable asking price (SE, 86k mi) — an asking price, not an offer.",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Price cut to $9,800 this week — now $4,780 under a proxy-trim (SE) estimate (32.8% under); if the car is actually an SEL or Limited the gap is bigger, so establish the trim before negotiating. Title is unstated: clean title in hand is the gating question, then the camera/pretensioner recall closures by VIN.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2021%20Hyundai%20Elantra%20Limited%20in%20Quartz%20White%2C%20front%20right.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2021–2023 Hyundai Elantra (File: 2021 Hyundai Elantra Limited in Quartz White, front right.jpg)"
   },
   {
     "url": "https://www.facebook.com/marketplace/item/1516566320492638/",
@@ -498,7 +1339,7 @@
     "deal_flag": true,
     "pref_score": 2,
     "meets_criteria": true,
-    "notes": "NEW find from the exhaustive audit (never in any daily sweep capture). Audit-era provisional grade superseded Nov 18: a full KBB/Edmunds/CarGurus estimate run was completed at this publish (see estimate components). Re-verified live Nov 18, 2026 at $9,999 / 66,000 mi. Fresh estimate $14,390 (median of the provider figures in estimate_components) — 30.5% under, grade A. Re-verified live 2026-11-19 at $9999 / 66,000 mi. Estimate carried from Nov 18, 2026 (price unchanged; re-verified live Nov 19, 2026). Estimate carried from Nov 19, 2026 (price unchanged; re-verified live Nov 26, 2026). Re-verified live 2026-12-02 at $9,999 / 66,000 mi. Estimate carried from Nov 18, 2026 (price unchanged; re-verified live Dec 2, 2026). Listed 7 weeks ago now. RE-VERIFIED 2026-12-09: live, unchanged at $9,999 / 66,000 mi. Estimate carried from 2026-11-18 (price unchanged; re-verified live Dec 9, 2026). RE-VERIFIED 2026-12-17: live, unchanged at $9,999 / 66,000 mi.",
+    "notes": "NEW find from the exhaustive audit (never in any daily sweep capture). Audit-era provisional grade superseded Nov 18: a full KBB/Edmunds/CarGurus estimate run was completed at this publish (see estimate components). Re-verified live Nov 18, 2026 at $9,999 / 66,000 mi. Fresh estimate $14,390 (median of the provider figures in estimate_components) — 30.5% under, grade A. Re-verified live 2026-11-19 at $9999 / 66,000 mi. Estimate carried from Nov 18, 2026 (price unchanged; re-verified live Nov 19, 2026). Estimate carried from Nov 19, 2026 (price unchanged; re-verified live Nov 26, 2026). Re-verified live 2026-12-02 at $9,999 / 66,000 mi. Estimate carried from Nov 18, 2026 (price unchanged; re-verified live Dec 2, 2026). Listed 7 weeks ago now. RE-VERIFIED 2026-12-09: live, unchanged at $9,999 / 66,000 mi. Estimate carried from 2026-11-18 (price unchanged; re-verified live Dec 9, 2026). RE-VERIFIED 2026-12-17: live, unchanged at $9,999 / 66,000 mi. RE-VERIFIED 2026-12-24: live, unchanged at $9,999 / 66,000 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -514,8 +1355,8 @@
       "No VIN in listing — decode VIN at viewing to confirm engine/trim"
     ],
     "first_seen_at": "2026-11-12",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -546,7 +1387,7 @@
       }
     ],
     "estimate_confidence": "Low",
-    "estimate_confidence_reason": "Three Nov 18, 2026 (prior-cycle) figures from two providers (an Edmunds LT-specific table was not published). Carried from Nov 19, 2026 (prior cycle); price unchanged, re-verified live Nov 26, 2026. Carried from 2026-11-18 (two+ cycles old); price unchanged, re-verified live Dec 9, 2026.",
+    "estimate_confidence_reason": "Three Nov 18, 2026 (prior-cycle) figures from two providers (an Edmunds LT-specific table was not published). Estimate carried from 2026-11-18 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "No CarMax figure is included in this estimate.",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "30.5% under estimate — offer near ask once the basics land: physical title (brand unstated) and a VIN decode at viewing to confirm the LT trim and 1.5T engine. Cold-start it and watch for misfire/oil use.",
@@ -554,86 +1395,81 @@
     "representative_image_source": "Wikimedia Commons — 2019–2025 Chevrolet Malibu (facelift) (File: Chevrolet Malibu LT (IX, Facelift) – f 30092022.jpg)"
   },
   {
-    "url": "https://www.facebook.com/marketplace/item/1797640037999036/",
-    "year": 2022,
-    "make": "Kia",
-    "model": "Forte",
-    "trim": "EX Sedan 4D",
-    "price": 10995,
-    "mileage": 40891,
-    "location": "Houston, TX",
-    "seller": "Nicolas A. Sammour (private; 32 reviews, joined 2007)",
+    "url": "https://www.facebook.com/marketplace/item/2384979852259868/",
+    "year": 2023,
+    "make": "Hyundai",
+    "model": "Tucson",
+    "trim": "SEL Sport Utility 4D (listed as SEL Plus)",
+    "price": 14900,
+    "mileage": 50000,
+    "location": "Spring, TX",
+    "seller": "Dino Pacheco (71 reviews, highly rated, joined 2024)",
     "hybrid": false,
     "android_auto": true,
     "reverse_cam": true,
     "lane_assist": null,
-    "reliability_score": 3.5,
-    "market_value_estimate": 15646,
+    "reliability_score": 3,
+    "market_value_estimate": 21200,
     "discount_pct": 29.7,
     "deal_flag": true,
-    "pref_score": 3,
+    "pref_score": 2,
     "meets_criteria": true,
-    "notes": "NEW 2026-12-08: IN FRAME and meets all must-haves: 2022 Forte, $10,995, 40,891 mi, listed 12 hours ago, clean title stated, rear camera + blind spot seller-stated, new fluids, 'All maintenance done', cold A/C. Android Auto confirmed by the matrix (standard on all 2022 Forte trims). Same-day estimate $15,646 (median of KBB LXS Fair Purchase $15,250, CarGurus 2022 average asking $16,042, ForCar 2022 median asking $13,995, ForCar 2022 private-seller asking $16,500) — 29.7% under, deal_flag true. Grade A: base A from the >=25% gap, reliability 3.5 -1, mileage <=60,000 +1, private seller +1; A+ not reached (reliability 3.5, not 5). TRIM CAVEAT: the EX trim does not exist for 2022 — if the car is a GT-Line the estimate is conservative (GT-Line FPP $17,950); if an LXS the estimate stands. Seller Nicolas A. Sammour, joined 2007, 32 reviews; phone number in the description. STANDOUT (with the trim caveat): grade A with all must-haves confirmed. RE-VERIFIED 2026-12-09: live, unchanged at $10,995 / 40,891 mi. RE-VERIFIED 2026-12-17: live, unchanged at $10,995 / 40,891 mi.",
-    "body_type": "Sedan",
+    "notes": "NEW FIND 2026-12-24 (Thursday fresh sweep, Tucson screen): 2023 Tucson listed as SEL Plus SUV, $14,900, 50,000 mi, Spring, private, clean title stated, listed 2 weeks ago. Same-day SEL-proxy estimate $21,200 (median of CarMax comparable SEL 58,620 mi $19,998, KBB SEL fair purchase $21,200, Ridekick SEL typical asking $22,313) — 29.7% under. Grade A: base A, reliability 3 -1, mileage <=60,000 +1, private seller +1, capped below A+ (reliability 3). AA + camera standard on 2022+ Tucson.",
+    "body_type": "SUV",
     "fuel": "Petrol",
     "transmission": "Automatic",
     "seller_type": "private",
     "grade": "A",
-    "estimate_sources": "KBB LXS Fair Purchase Price, CarGurus 2022 Forte average asking, ForCar 2022 median asking, ForCar 2022 private-seller asking",
-    "engine": "2.0L Nu MPI I4",
-    "engine_evidence": "Factory fit: every non-GT 2022 Forte is the 2.0L MPI; the listing does not state the engine.",
+    "estimate_sources": "CarMax comparable SEL 58,620 mi $19,998; KBB fair purchase (SEL proxy) $21,200; Ridekick SEL typical asking $22,313",
+    "engine": "2.5L Smartstream I4",
+    "engine_evidence": "Factory fit: 2023 Tucson SEL gas = 2.5L Smartstream (not Theta II)",
     "title_status": "clean-stated",
-    "title_evidence": "Seller states 'Clean title' in the description.",
+    "title_evidence": "Seller states 'Titulo limpio' (clean title); FB shows clear history",
     "verification_blockers": [
-      "TRIM MISMATCH: Kia discontinued the EX trim for 2022 (J.D. Power / KBB / Kia media) — this car is an LXS or GT-Line mislabelled EX; verify the trim by VIN before grading is final",
-      "ABS/HECU fire-recall applicability by VIN (Forte 2019 dossier) — check NHTSA",
-      "Title clean stated — verify the physical title before money moves"
+      "Trim/package identity: SEL Plus is not a 2023 trim — establish SEL vs SEL+Convenience and FWD vs AWD by VIN (Convenience 10.25in screen deletes wireless AA; wired remains)",
+      "Title clean stated — verify the physical title and VIN before money moves",
+      "Oil level/history and open-recall check by VIN (2.5 Smartstream)",
+      "At $14,900 asking, tax/fees push total cash over $15,000 — negotiate with that priced in"
     ],
-    "first_seen_at": "2026-12-08",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "first_seen_at": "2026-12-24",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
     "price_history": [
       {
-        "date": "2026-12-08",
-        "price": 10995
+        "date": "2026-12-24",
+        "price": 14900
       }
     ],
     "estimate_components": [
       {
-        "date": "2026-12-08",
-        "figure": 15250,
+        "provider": "CarMax",
+        "figure": 19998,
+        "figure_type": "comparable-asking",
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "KBB",
+        "figure": 21200,
         "figure_type": "fair-purchase",
-        "provider": "KBB"
+        "date": "2026-12-24"
       },
       {
-        "date": "2026-12-08",
-        "figure": 16042,
+        "provider": "Ridekick",
+        "figure": 22313,
         "figure_type": "average-asking",
-        "provider": "CarGurus"
-      },
-      {
-        "date": "2026-12-08",
-        "figure": 13995,
-        "figure_type": "average-asking",
-        "provider": "ForCar"
-      },
-      {
-        "date": "2026-12-08",
-        "figure": 16500,
-        "figure_type": "private-party",
-        "provider": "ForCar"
+        "date": "2026-12-24"
       }
     ],
-    "estimate_confidence": "Low",
-    "estimate_confidence_reason": "No EX-specific figure exists — Kia discontinued the EX trim for 2022, so the estimate mixes an LXS Fair Purchase Price with model-wide 2022 asking figures; the trim itself is unverified. Estimate carried from 2026-12-08 (prior cycle), re-verified live Dec 17, 2026.",
-    "estimate_carmax_note": "No CarMax figure — no CarMax comparable obtained for this record.",
+    "estimate_confidence": "Medium",
+    "estimate_confidence_reason": "3 providers/same cycle, but SEL Plus is not a 2023 Tucson trim (lineup SE/SEL/XRT/N Line/Limited; SEL could add a Convenience package), so all inputs are SEL proxy; KBB/Ridekick typical-mileage, CarMax comparable ~9k more miles.",
+    "estimate_carmax_note": "CarMax figure included: $19,998 comparable asking price (SEL, 58,620 mi, Texas) — an asking price, not a CarMax offer.",
     "listing_source": "Facebook Marketplace",
-    "negotiation_notes": "Priced $4,651 under the $15,646 estimate (29.7% under) at 40,891 miles — the trim is the lever: Kia dropped the EX trim for 2022, so verify the trim by VIN before travelling; if it is a GT-Line the estimate is conservative. Clean title stated: verify the physical title and run NICB/NMVTIS. Seller joined in 2007 with 32 reviews — a long-standing account, but the trim question still decides the price.",
-    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kia%20Forte%20%28BD%29%20Washington%20DC%20Metro%20Area%2C%20USA%20%282%29.jpg?width=640",
-    "representative_image_source": "Wikimedia Commons — Kia Forte (BD) (File: Kia Forte (BD) Washington DC Metro Area, USA (2).jpg)"
+    "negotiation_notes": "Priced $6,300 under the $21,200 estimate (29.7% under) with a clean title stated — but \"SEL Plus\" is not a 2023 Tucson trim, so establish what it actually is (SEL, SEL+Convenience, FWD vs AWD) by VIN before negotiating; the estimate is SEL-proxy and conservative if it has the Convenience package. At $14,900 asking, tax/fees push total cash over $15,000 — price that in.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2023%20Hyundai%20Tucson%20Signature%20%28India%29%20front%20view.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2023 Hyundai Tucson (NX4) front view, India-market Signature (File: 2023 Hyundai Tucson Signature (India) front view.jpg)"
   },
   {
     "url": "https://www.facebook.com/marketplace/item/1778585043338605/",
@@ -655,7 +1491,7 @@
     "deal_flag": true,
     "pref_score": 3,
     "meets_criteria": true,
-    "notes": "NEW 2026-12-15 (listing itself 15 weeks old): $10,500 cash, 35,000 mi, AA/camera seller-stated, leather/sunroof claimed. Estimate $14,829 median — 29.2% under. Grade A-: base A, rel 3.5 -1, <=60k +1, no private point. NOT reported as standout: title unstated + stale listing. RE-VERIFIED 2026-12-17: live, unchanged at $10,500 / 35,000 mi. UPDATE 2026-12-17: grade corrected A- -> A on the rubric recompute (reliability 3.5 is neutral, board precedent; staging had applied a -1 step).",
+    "notes": "NEW 2026-12-15 (listing itself 15 weeks old): $10,500 cash, 35,000 mi, AA/camera seller-stated, leather/sunroof claimed. Estimate $14,829 median — 29.2% under. Grade A-: base A, rel 3.5 -1, <=60k +1, no private point. NOT reported as standout: title unstated + stale listing. RE-VERIFIED 2026-12-17: live, unchanged at $10,500 / 35,000 mi. UPDATE 2026-12-17: grade corrected A- -> A on the rubric recompute (reliability 3.5 is neutral, board precedent; staging had applied a -1 step). RE-VERIFIED 2026-12-24: live, unchanged at $10,500 / 35,000 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -673,8 +1509,8 @@
       "ABS/HECU fire-recall check by VIN"
     ],
     "first_seen_at": "2026-12-15",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -710,13 +1546,167 @@
         "date": "2026-12-15"
       }
     ],
-    "estimate_confidence": "Medium",
-    "estimate_confidence_reason": "Multi-source same-day; one range-midpoint input.",
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Multi-source same-day; one range-midpoint input. Estimate carried from 2026-12-15 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "Priced $4,329 under the $14,829 estimate (29.2% under) at only 35,000 miles, but listed 16 weeks and the title is not stated at all — the first question is why it is still here and whether a clean title is in hand; no deposit until both are answered. Confirm whether the seller is a dealer and what fees apply before agreeing a price.",
     "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kia%20Forte%20%28BD%29%20Washington%20DC%20Metro%20Area%2C%20USA%20%282%29.jpg?width=640",
     "representative_image_source": "Wikimedia Commons — Kia Forte (BD) (File: Kia Forte (BD) Washington DC Metro Area, USA (2).jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/1159315293226345/",
+    "year": 2023,
+    "make": "Hyundai",
+    "model": "Elantra",
+    "trim": "Hybrid Limited HEV Sedan 4D",
+    "price": 13993,
+    "mileage": 86799,
+    "location": "Houston, TX",
+    "seller": "Matt Guidry / Humble Hyundai (12 reviews, joined 2021)",
+    "hybrid": true,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 4,
+    "market_value_estimate": 19277,
+    "discount_pct": 27.4,
+    "deal_flag": true,
+    "pref_score": 6,
+    "meets_criteria": true,
+    "notes": "NEW 2026-12-22. Grade A: base A (>=25%), rel 4 neutral, 87k neutral, dealer no step; A+ reserved. STANDOUT economics (hybrid first preference) with dealer/title caveats above. RE-VERIFIED 2026-12-24: live, unchanged at $13,993 / 86,799 mi.",
+    "body_type": "Sedan",
+    "fuel": "Hybrid",
+    "transmission": "Automatic",
+    "seller_type": "dealer",
+    "grade": "A",
+    "estimate_sources": "KBB 2023 Elantra Hybrid Limited Fair Purchase, CarGurus 2023 Elantra Hybrid average, UseCarScout Limited HEV average asking (same-day check 2026-12-22); no CarMax figure",
+    "engine": "1.6L hybrid + 6-speed automatic (seller-stated)",
+    "engine_evidence": "CN7 Hybrid Limited: AA standard (10.25in nav, wired), camera standard per expert guide Phase 3 pack. Hybrid rel 4; MCU recall 23V589000/248 (2021-2023) must show closed.",
+    "title_status": "clear-history-only",
+    "title_evidence": "Structured: clear history, very good condition. No title-brand statement in description; dealer listing (Humble Hyundai, stock number in text; VIN printed in listing — not stored). SRP showed $13,993 was $17,293, listed 6 weeks.",
+    "verification_blockers": [
+      "Dealer price — confirm out-the-door total incl. doc/fees and that $13,993 is cash price, not finance-conditioned",
+      "Title brand unstated — dealer must show clean title/history report",
+      "MCU recall 23V589000/248 completion by VIN",
+      "Hybrid battery health scan at 86,799 mi; listed 6 weeks at a dealer — ask why unsold"
+    ],
+    "first_seen_at": "2026-12-22",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-22",
+        "price": 13993
+      }
+    ],
+    "estimate_components": [
+      {
+        "provider": "KBB 2023 Elantra Hybrid Limited Fair Purchase",
+        "figure": 18850,
+        "figure_type": "fair-purchase",
+        "date": "2026-12-22"
+      },
+      {
+        "provider": "CarGurus 2023 Elantra Hybrid average price",
+        "figure": 19277,
+        "figure_type": "average-asking",
+        "date": "2026-12-22"
+      },
+      {
+        "provider": "UseCarScout 2023 Elantra Limited HEV average asking",
+        "figure": 19871,
+        "figure_type": "average-asking",
+        "date": "2026-12-22"
+      }
+    ],
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Multi-source same-day; CarGurus figure is model-wide, mileage above typical (86,799). Confidence Low: two proxy inputs (model-wide CarGurus average + mileage-mismatched typicals).",
+    "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $5,284 under the $19,277 estimate (27.4% under) and it is the hybrid the search prefers — but it is a dealer car (Humble Hyundai) listed 6 weeks with no title-brand statement. Negotiate the out-the-door cash price in writing (doc/fees included, not finance-conditioned), require the clean title/history report, the MCU recall 23V589000 closure by VIN, and a hybrid battery health scan at 86,799 miles.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2021%20Hyundai%20Elantra%20Limited%20in%20Quartz%20White%2C%20front%20right.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2021–2023 Hyundai Elantra (File: 2021 Hyundai Elantra Limited in Quartz White, front right.jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/1804012034639577/",
+    "year": 2024,
+    "make": "Kia",
+    "model": "Forte",
+    "trim": "Trim not stated",
+    "price": 11500,
+    "mileage": 34000,
+    "location": "Houston, TX",
+    "seller": "Mohammed M Allami (21 reviews, very responsive)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 3.5,
+    "market_value_estimate": 15610,
+    "discount_pct": 26.3,
+    "deal_flag": true,
+    "pref_score": 3,
+    "meets_criteria": true,
+    "notes": "NEW 2026-12-22, listed 18 hours ago. Grade A: base A (>=25% under), rel 3.5 neutral, 34k +1, private +1; A+ reserved (rel not 5, trim unstated). STANDOUT — clean title stated, must-haves confirmed. RE-VERIFIED 2026-12-24: live, unchanged at $11,500 / 34,000 mi.",
+    "body_type": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "private",
+    "grade": "A",
+    "estimate_sources": "KBB 2024 Forte LX Fair Purchase, KBB 2024 Forte LXS resale value, KBB Fair Market Range low via dealer listings (same-day check 2026-12-22); no CarMax figure",
+    "engine": "2.0L Nu MPI + IVT (factory fit, non-GT Forte; trim unstated)",
+    "engine_evidence": "Seller states wireless CarPlay/Android, backup camera, big screen; AA standard all 2024 Forte trims, camera standard. Trim unstated in listing.",
+    "title_status": "clean-stated",
+    "title_evidence": "Seller: 'Clean title in hand', 'no airbags deployed'; structured 1 owner, paid off, clear history. Listed 18 hours ago.",
+    "verification_blockers": [
+      "Verify trim by VIN (estimate is LX/LXS proxy; GT would change engine/grade)",
+      "Clean title in hand — verify physical title, name match, no lien",
+      "IVT behaviour on extended test drive + service history",
+      "Why 4 new tires + new battery at 34k mi — check alignment/accident history"
+    ],
+    "first_seen_at": "2026-12-22",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-22",
+        "price": 11500
+      }
+    ],
+    "estimate_components": [
+      {
+        "provider": "KBB 2024 Forte LXS resale value",
+        "figure": 15450,
+        "figure_type": "resale",
+        "date": "2026-12-22"
+      },
+      {
+        "provider": "KBB 2024 Forte LX Fair Purchase",
+        "figure": 15610,
+        "figure_type": "fair-purchase",
+        "date": "2026-12-22"
+      },
+      {
+        "provider": "KBB 2024 Forte LXS Fair Market Range low",
+        "figure": 16110,
+        "figure_type": "range-low",
+        "date": "2026-12-22"
+      }
+    ],
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Trim unstated — proxy-trim (LX/LXS) estimate; all three figures KBB-family.",
+    "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $4,110 under a proxy-trim estimate (26.3% under) at only 34,000 miles with a clean title stated — establish the trim by VIN first (the estimate assumes LX/LXS; a GT would change the engine and the grade), and ask why it needed four new tires and a battery at 34k. If trim and title check out, the low miles are the value; negotiate on condition evidence, not a lowball.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Kia%20Forte%20LXS%2C%20front%20right%2C%2009-12-2026.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2024 Kia Forte LXS sedan (BD facelift, same as 2022–2023) (File: 2024 Kia Forte LXS, front right, 09-12-2026.jpg)"
   },
   {
     "url": "https://www.facebook.com/marketplace/item/1520932036624996/",
@@ -738,7 +1728,7 @@
     "deal_flag": true,
     "pref_score": 2,
     "meets_criteria": true,
-    "notes": "NEW 2026-12-15: listed a day ago, $11,500, 54,350 mi, clean blue title stated, 2 keys, minor cosmetic damage. Estimate $15,352 median — 25.1% under. Grade A: base A (>=25%), rel 3 -1, <=60k +1, private +1 (net above A, capped at A; A+ reserved criteria not met). STANDOUT (grade A, must-haves confirmed). VIN was in listing text — not stored per VIN rule. RE-VERIFIED 2026-12-17: live, unchanged at $11,500 / 54,350 mi.",
+    "notes": "NEW 2026-12-15: listed a day ago, $11,500, 54,350 mi, clean blue title stated, 2 keys, minor cosmetic damage. Estimate $15,352 median — 25.1% under. Grade A: base A (>=25%), rel 3 -1, <=60k +1, private +1 (net above A, capped at A; A+ reserved criteria not met). STANDOUT (grade A, must-haves confirmed). VIN was in listing text — not stored per VIN rule. RE-VERIFIED 2026-12-17: live, unchanged at $11,500 / 54,350 mi. RE-VERIFIED 2026-12-24: live, unchanged at $11,500 / 54,350 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -758,8 +1748,8 @@
       "Title in hand / name match"
     ],
     "first_seen_at": "2026-12-15",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -801,8 +1791,8 @@
         "date": "2026-12-15"
       }
     ],
-    "estimate_confidence": "Medium",
-    "estimate_confidence_reason": "Multi-source same-day; one model-wide proxy input (CarGurus).",
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Multi-source same-day; one model-wide proxy input (CarGurus). Estimate carried from 2026-12-15 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "Priced $3,852 under the $15,352 estimate (25.1% under) with a clean blue title stated — move fast, but the recall closures (camera 24V879, pretensioner 22V354) and the key-start theft gate are VIN questions to clear from home before travelling. Minor cosmetic damage is already disclosed; use it only as a small final adjustment, not a lowball.",
@@ -810,12 +1800,88 @@
     "representative_image_source": "Wikimedia Commons — 2021–2023 Hyundai Elantra (File: 2021 Hyundai Elantra Limited in Quartz White, front right.jpg)"
   },
   {
+    "url": "https://www.facebook.com/marketplace/item/1797640037999036/",
+    "year": 2022,
+    "make": "Kia",
+    "model": "Forte",
+    "trim": "Trim not stated (listed as EX)",
+    "price": 10995,
+    "mileage": 40891,
+    "location": "Houston, TX",
+    "seller": "Nicolas A. Sammour (private; 32 reviews, joined 2007)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 3.5,
+    "market_value_estimate": 14200,
+    "discount_pct": 22.6,
+    "deal_flag": true,
+    "pref_score": 3,
+    "meets_criteria": true,
+    "notes": "NEW 2026-12-08: IN FRAME and meets all must-haves: 2022 Forte, $10,995, 40,891 mi, listed 12 hours ago, clean title stated, rear camera + blind spot seller-stated, new fluids, 'All maintenance done', cold A/C. Android Auto confirmed by the matrix (standard on all 2022 Forte trims). Same-day estimate $15,646 (median of KBB LXS Fair Purchase $15,250, CarGurus 2022 average asking $16,042, ForCar 2022 median asking $13,995, ForCar 2022 private-seller asking $16,500) — 29.7% under, deal_flag true. Grade A: base A from the >=25% gap, reliability 3.5 -1, mileage <=60,000 +1, private seller +1; A+ not reached (reliability 3.5, not 5). TRIM CAVEAT: the EX trim does not exist for 2022 — if the car is a GT-Line the estimate is conservative (GT-Line FPP $17,950); if an LXS the estimate stands. Seller Nicolas A. Sammour, joined 2007, 32 reviews; phone number in the description. STANDOUT (with the trim caveat): grade A with all must-haves confirmed. RE-VERIFIED 2026-12-09: live, unchanged at $10,995 / 40,891 mi. RE-VERIFIED 2026-12-17: live, unchanged at $10,995 / 40,891 mi. UPDATE 2026-12-24: estimate refreshed from the Dec 22 staging re-verification ($15,646 -> $14,200, discount 29.7% -> 22.6%, grade stays A on the rubric recompute — staging A- was an arithmetic error); trim shortened to Trim not stated (listed as EX); board first-seen/price-history/image preserved. RE-VERIFIED 2026-12-24: live, unchanged at $10,995 / 40,891 mi.",
+    "body_type": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "private",
+    "grade": "A",
+    "estimate_sources": "KBB 2022 Forte LXS Fair Purchase, KBB 2022 Forte FE Fair Purchase, CarGurus 2022 Forte average (same-day refresh 2026-12-22); no CarMax figure",
+    "engine": "2.0L Nu MPI + IVT (factory fit, non-GT Forte)",
+    "engine_evidence": "AA standard all 2022 Forte trims; seller states rear camera, blind spot, clean title, new fluids.",
+    "title_status": "clean-stated",
+    "title_evidence": "Seller: 'Clean title'. Listed 2 weeks ago; same price/miles as Dec 8 staging.",
+    "verification_blockers": [
+      "Verify actual trim by VIN (LXS vs GT-Line changes estimate)",
+      "Physical clean title / name match",
+      "IVT test drive + fluid history"
+    ],
+    "first_seen_at": "2026-12-08",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-08",
+        "price": 10995
+      }
+    ],
+    "estimate_components": [
+      {
+        "provider": "KBB 2022 Forte LXS Fair Purchase",
+        "figure": 13300,
+        "figure_type": "fair-purchase",
+        "date": "2026-12-22"
+      },
+      {
+        "provider": "KBB 2022 Forte FE Fair Purchase",
+        "figure": 14200,
+        "figure_type": "fair-purchase",
+        "date": "2026-12-22"
+      },
+      {
+        "provider": "CarGurus 2022 Forte average price (model-wide)",
+        "figure": 15675,
+        "figure_type": "average-asking",
+        "date": "2026-12-22"
+      }
+    ],
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Trim mislabelled (no 2022 EX) — proxy-trim estimate.",
+    "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $3,205 under the refreshed $14,200 estimate (22.6% under) at 40,891 miles — the trim is the lever: Kia dropped the EX trim for 2022, so verify the actual trim by VIN before travelling; if it is a GT-Line the estimate is conservative. Clean title stated: verify the physical title and run NICB/NMVTIS. Seller joined in 2007 with 32 reviews — a long-standing account, but the trim question still decides the price.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kia%20Forte%20%28BD%29%20Washington%20DC%20Metro%20Area%2C%20USA%20%282%29.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — Kia Forte (BD) (File: Kia Forte (BD) Washington DC Metro Area, USA (2).jpg)"
+  },
+  {
     "url": "https://www.facebook.com/marketplace/item/1154890927248599/",
     "year": 2020,
     "make": "Hyundai",
     "model": "Sonata",
     "trim": "SEL Sedan 4D",
-    "price": 13000,
+    "price": 12500,
     "mileage": 37000,
     "location": "Missouri City, TX",
     "seller": "Younes Ihd (private seller, Facebook Marketplace; joined 2009; 13 reviews)",
@@ -825,11 +1891,11 @@
     "lane_assist": null,
     "reliability_score": 4,
     "market_value_estimate": 15994,
-    "discount_pct": 18.7,
+    "discount_pct": 21.8,
     "deal_flag": true,
     "pref_score": 4,
     "meets_criteria": true,
-    "notes": "NEW FIND 2026-12-09 (Thursday fresh sweep, Sonata screen 1): 2020 Sonata SEL, $13,000, 37,000 mi, Missouri City, private, paid off, 2 owners, listed a day ago. Same-day estimate $15,994 (median of KBB Fair Purchase $14,700, J.D. Power average paid $13,963, UseCarScout SEL average asking $15,994, CarGurus average asking $16,308, CarWhere median $16,900 at 76,200 mi) — 18.7% under, deal_flag true. Grade A: base B+ from the 18-25% gap, mileage <=60,000 +1, private seller +1; A+ not reached (reliability 4, not 5). AA + reverse camera matrix-confirmed (DN8: AA standard all trims; camera standard). DN8 2.5L is NOT Theta II. RE-VERIFIED 2026-12-17: live, unchanged at $13,000 / 37,000 mi.",
+    "notes": "NEW FIND 2026-12-09 (Thursday fresh sweep, Sonata screen 1): 2020 Sonata SEL, $13,000, 37,000 mi, Missouri City, private, paid off, 2 owners, listed a day ago. Same-day estimate $15,994 (median of KBB Fair Purchase $14,700, J.D. Power average paid $13,963, UseCarScout SEL average asking $15,994, CarGurus average asking $16,308, CarWhere median $16,900 at 76,200 mi) — 18.7% under, deal_flag true. Grade A: base B+ from the 18-25% gap, mileage <=60,000 +1, private seller +1; A+ not reached (reliability 4, not 5). AA + reverse camera matrix-confirmed (DN8: AA standard all trims; camera standard). DN8 2.5L is NOT Theta II. RE-VERIFIED 2026-12-17: live, unchanged at $13,000 / 37,000 mi. RE-VERIFIED 2026-12-24: live, price cut $13,000 -> $12,500 (37,000 mi); discount recomputed against the carried $15,994 estimate.",
     "body_type": "sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -846,8 +1912,8 @@
       "Missouri City is ~30 min from Stafford — travel only if the deal holds after the checks above"
     ],
     "first_seen_at": "2026-12-09",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -855,6 +1921,10 @@
       {
         "date": "2026-12-09",
         "price": 13000
+      },
+      {
+        "date": "2026-12-24",
+        "price": 12500
       }
     ],
     "estimate_components": [
@@ -889,11 +1959,11 @@
         "provider": "CarWhere"
       }
     ],
-    "estimate_confidence": "Medium",
-    "estimate_confidence_reason": "Multi-source, current cycle; CarGurus average is model-wide and CarWhere median is at 76,200 mi (mileage-mismatched proxies). Estimate carried from 2026-12-09 (prior cycle), re-verified live Dec 17, 2026.",
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Multi-source, current cycle; CarGurus average is model-wide and CarWhere median is at 76,200 mi (mileage-mismatched proxies). Estimate carried from 2026-12-09 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "No CarMax figure — no CarMax comparable obtained for this record.",
     "listing_source": "Facebook Marketplace",
-    "negotiation_notes": "18.7% under estimate with only 37,000 mi — strong gap; move fast and verify paperwork rather than haggling hard. Title stated only as paid off — ask to see the title in hand before any deposit. Listed a day ago — fresh listing; confirm it is still available before travelling to Missouri City. PPI: confirm the 2.5L Smartstream by VIN and check for open recalls.",
+    "negotiation_notes": "Price cut to $12,500 this week — now $3,494 under the $15,994 estimate (21.8% under) at only 37,000 miles. Title stated only as paid off: ask to see the title in hand before any deposit. The cut is the leverage already taken; verify paperwork and move rather than haggling further. PPI: confirm the 2.5L Smartstream by VIN and check for open recalls.",
     "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2021%20Hyundai%20Sonata%201.6T%20Luxury%2C%20Front%20Right%2C%2005-24-2021.jpg?width=640",
     "representative_image_source": "Wikimedia Commons — 2020–2023 Hyundai Sonata (File: 2021 Hyundai Sonata 1.6T Luxury, Front Right, 05-24-2021.jpg)"
   },
@@ -917,7 +1987,7 @@
     "deal_flag": true,
     "pref_score": 2,
     "meets_criteria": true,
-    "notes": "NEW find from the exhaustive audit (never in any daily sweep capture). Audit-era provisional grade superseded Nov 18: a full KBB/Edmunds/CarGurus estimate run was completed at this publish (see estimate components). Re-verified live Nov 18, 2026 at $7,500 / 69,000 mi. Fresh estimate $15,986 (median of the provider figures in estimate_components) — 53.1% under, grade A-. Seller type was recorded as uncertain (“dealer?”) at audit staging; it is graded as a dealer sale (no private-seller step) — confirm at viewing. Trim updated to LT on the seller’s own live description (source hierarchy: seller statements re-read live outrank staging labels); the staging label said “limited” — the conflict stays in the blockers. Re-verified live 2026-11-19 at $7500 / 69,000 mi. FLAG parent: trim display still reads 'limited LT' (conflict stands); description says 'clean' — ambiguous (condition vs title); title stays unknown. Estimate carried from Nov 18, 2026 (price unchanged; re-verified live Nov 19, 2026). Estimate carried from Nov 19, 2026 (price unchanged; re-verified live Nov 26, 2026). Re-verified live 2026-12-02 at $7,500 / 69,000 mi. Estimate carried from Nov 18, 2026 (price unchanged; re-verified live Dec 2, 2026). Listed 20 weeks ago now. Listing page still shows 'Dealership' — consistent with the board's dealer seller type. RE-VERIFIED 2026-12-09: live, unchanged at $7,500 / 69,000 mi. Estimate carried from 2026-11-18 (price unchanged; re-verified live Dec 9, 2026). RE-VERIFIED 2026-12-17: live, unchanged at $7,500 / 69,000 mi.",
+    "notes": "NEW find from the exhaustive audit (never in any daily sweep capture). Audit-era provisional grade superseded Nov 18: a full KBB/Edmunds/CarGurus estimate run was completed at this publish (see estimate components). Re-verified live Nov 18, 2026 at $7,500 / 69,000 mi. Fresh estimate $15,986 (median of the provider figures in estimate_components) — 53.1% under, grade A-. Seller type was recorded as uncertain (“dealer?”) at audit staging; it is graded as a dealer sale (no private-seller step) — confirm at viewing. Trim updated to LT on the seller’s own live description (source hierarchy: seller statements re-read live outrank staging labels); the staging label said “limited” — the conflict stays in the blockers. Re-verified live 2026-11-19 at $7500 / 69,000 mi. FLAG parent: trim display still reads 'limited LT' (conflict stands); description says 'clean' — ambiguous (condition vs title); title stays unknown. Estimate carried from Nov 18, 2026 (price unchanged; re-verified live Nov 19, 2026). Estimate carried from Nov 19, 2026 (price unchanged; re-verified live Nov 26, 2026). Re-verified live 2026-12-02 at $7,500 / 69,000 mi. Estimate carried from Nov 18, 2026 (price unchanged; re-verified live Dec 2, 2026). Listed 20 weeks ago now. Listing page still shows 'Dealership' — consistent with the board's dealer seller type. RE-VERIFIED 2026-12-09: live, unchanged at $7,500 / 69,000 mi. Estimate carried from 2026-11-18 (price unchanged; re-verified live Dec 9, 2026). RE-VERIFIED 2026-12-17: live, unchanged at $7,500 / 69,000 mi. RE-VERIFIED 2026-12-24: live, unchanged at $7,500 / 69,000 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -935,8 +2005,8 @@
       "Trim conflict: staged as “Malibu limited” but the seller’s own live description says “2023 Chevy Malibu LT” — confirm the trim on the car/VIN"
     ],
     "first_seen_at": "2026-11-12",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -973,12 +2043,89 @@
       }
     ],
     "estimate_confidence": "Low",
-    "estimate_confidence_reason": "LT figures used on the seller’s own description (“2023 Chevy Malibu LT”); tables run near this car’s 69,000 miles. Trim is contested by the staging label — see notes. Carried from Nov 19, 2026 (prior cycle); price unchanged, re-verified live Nov 26, 2026. Carried from 2026-11-18 (two+ cycles old); price unchanged, re-verified live Dec 9, 2026.",
+    "estimate_confidence_reason": "LT figures used on the seller’s own description (“2023 Chevy Malibu LT”); tables run near this car’s 69,000 miles. Trim is contested by the staging label — see notes. Estimate carried from 2026-11-18 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "No CarMax figure is included in this estimate.",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "Deepest discount on the board — 53.1% under estimate at a dealer. Do not chase a lower price; chase proof: physical title, the N262551720 camera-recall remedy closed by VIN, and the trim conflict resolved (listed 'limited', described as LT). Get the out-the-door figure in writing.",
     "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chevrolet%20Malibu%20LT%20%28IX%2C%20Facelift%29%20%E2%80%93%20f%2030092022.jpg?width=640",
     "representative_image_source": "Wikimedia Commons — 2019–2025 Chevrolet Malibu (facelift) (File: Chevrolet Malibu LT (IX, Facelift) – f 30092022.jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/3969593519849949/",
+    "year": 2022,
+    "make": "Hyundai",
+    "model": "Tucson",
+    "trim": "SEL Sport Utility 4D",
+    "price": 11400,
+    "mileage": 96000,
+    "location": "Houston, TX",
+    "seller": "Brayan Ocando (50 reviews, joined 2009)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 3,
+    "market_value_estimate": 19200,
+    "discount_pct": 40.6,
+    "deal_flag": true,
+    "pref_score": 2,
+    "meets_criteria": true,
+    "notes": "NEW FIND 2026-12-24 (Thursday fresh sweep, Tucson screen): 2022 Tucson SEL SUV, $11,400, 96,000 mi, Houston, private, TX blue title in hand stated, listed 17 hours before capture. Same-day estimate $19,200 (median of CarMax comparable SEL 91,522 mi $16,998 via OAV, KBB SEL fair purchase $19,200, Ridekick SEL typical asking $20,624) — 40.6% under, overstated by typical-mileage inputs. Grade A-: base A, reliability 3 -1, 90-100k mi -1, private seller +1. AA + camera standard on 2022+ Tucson.",
+    "body_type": "SUV",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "private",
+    "grade": "A-",
+    "estimate_sources": "CarMax comparable SEL 91,522 mi $16,998 (via OAV); KBB fair purchase (SEL) $19,200; Ridekick SEL typical asking $20,624",
+    "engine": "2.5L Smartstream I4",
+    "engine_evidence": "Factory fit: 2022 Tucson SEL gas = 2.5L Smartstream (not Theta II)",
+    "title_status": "clean-stated",
+    "title_evidence": "Seller states original TX blue title in hand; FB shows paid off, clear history",
+    "verification_blockers": [
+      "Title blue/clean stated — verify the physical TX title brand, name match and lien status in person",
+      "96,000 mi — verify odometer, accident history and oil level/history; discount vs the mileage-matched CarMax comparable is ~33%, not 40.6%",
+      "Open-recall check by VIN (2022 Tucson recalls on record)",
+      "Listed 17 hours at capture — verify still available, no sight-unseen deposit"
+    ],
+    "first_seen_at": "2026-12-24",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-24",
+        "price": 11400
+      }
+    ],
+    "estimate_components": [
+      {
+        "provider": "CarMax (via OAV)",
+        "figure": 16998,
+        "figure_type": "comparable-asking",
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "KBB",
+        "figure": 19200,
+        "figure_type": "fair-purchase",
+        "date": "2026-12-24"
+      },
+      {
+        "provider": "Ridekick",
+        "figure": 20624,
+        "figure_type": "average-asking",
+        "date": "2026-12-24"
+      }
+    ],
+    "estimate_confidence": "Medium",
+    "estimate_confidence_reason": "3 providers/same cycle/same trim, but 96k mi is well above typical for a 2022, so the KBB/Ridekick typical-mileage inputs overstate value and the true discount is smaller; the mileage-matched CarMax input ($16,998 at 91.5k, AWD) is the honest anchor.",
+    "estimate_carmax_note": "CarMax figure included: $16,998 comparable asking price (SEL AWD, 91,522 mi, via OAV listing of the CarMax Riverside car) — an asking price, not a CarMax offer.",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $7,800 under the $19,200 estimate (40.6% under; ~33% under even the mileage-matched CarMax comparable) with a TX blue title stated in hand, listed 17 hours at capture — verify title brand, odometer (96,000 miles) and accident history in person, and run the VIN for the open 2022 Tucson recalls. If it checks out, move fast; do not send a deposit sight-unseen.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2023%20Hyundai%20Tucson%20Signature%20%28India%29%20front%20view.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2023 Hyundai Tucson (NX4) front view, India-market Signature (File: 2023 Hyundai Tucson Signature (India) front view.jpg)"
   },
   {
     "url": "https://www.facebook.com/marketplace/item/1116325334495313/",
@@ -1000,7 +2147,7 @@
     "deal_flag": true,
     "pref_score": 2,
     "meets_criteria": true,
-    "notes": "UPDATE 2026-12-02: re-verified live — still $8,865 / 94,442 mi, unchanged. Estimate ($13,150) and grade A- carried from 2026-11-25; Thursday must re-run same-day figures before it ships. Listed 3 weeks ago now. STANDOUT — grade A-: $8,865 is 32.6% under the $13,150 same-day estimate (median of KBB LT Fair Purchase $13,900, KBB LT private-party Good $13,150, HonestCarValue 90k-120k mi median asking $10,880, CarMax recent offer $9,400 at 94,900 mi, CarWhere 2021 Malibu median asking $14,574 at 94,627 mi) — base A (25%+), -1 reliability 3, -1 mileage 90,000-100,000, +1 private seller. MEETS all must-haves: AA + rear vision camera are factory-standard on every 2021 Malibu (CarGurus 2021 review; Monroney window sticker lists wireless Android Auto + Rear Vision Camera as standard equipment); clean title seller-stated ('CLEAN TITLE'). Listed 2 weeks ago. Grey exterior, automatic, petrol. Twin listing item 1436800358576054 (Abdullah, $8,885, 94,652 mi) carries the identical description text — staged once as this LT record; Thursday must resolve the possible duplicate. RE-VERIFIED 2026-12-09: price cut $8,865 -> $8,465; discount now 35.6% vs $13,150 estimate. NOTE FOR PARENT: staged grade A- does not show the rubric's 90-100k mileage -1 step (base A, rel 3 -1, 94,442 mi -1, private +1 = B+ by the book); grade kept A- pending your review. UPDATE 2026-12-09: estimate corrected to the Dec 3, 2026 same-day median ($13,575) — the staged $13,150 figure was a single KBB private-party component, not the median; price cut $8,865 -> $8,465, re-verified live Dec 9, 2026. Estimate carried from Dec 3, 2026; price cut $8,865 -> $8,465, re-verified live Dec 9, 2026. RE-VERIFIED 2026-12-17: live, price cut $8,465 -> $8,280 (94,442 mi unchanged); discount recomputed against the carried $13,575 estimate.",
+    "notes": "UPDATE 2026-12-02: re-verified live — still $8,865 / 94,442 mi, unchanged. Estimate ($13,150) and grade A- carried from 2026-11-25; Thursday must re-run same-day figures before it ships. Listed 3 weeks ago now. STANDOUT — grade A-: $8,865 is 32.6% under the $13,150 same-day estimate (median of KBB LT Fair Purchase $13,900, KBB LT private-party Good $13,150, HonestCarValue 90k-120k mi median asking $10,880, CarMax recent offer $9,400 at 94,900 mi, CarWhere 2021 Malibu median asking $14,574 at 94,627 mi) — base A (25%+), -1 reliability 3, -1 mileage 90,000-100,000, +1 private seller. MEETS all must-haves: AA + rear vision camera are factory-standard on every 2021 Malibu (CarGurus 2021 review; Monroney window sticker lists wireless Android Auto + Rear Vision Camera as standard equipment); clean title seller-stated ('CLEAN TITLE'). Listed 2 weeks ago. Grey exterior, automatic, petrol. Twin listing item 1436800358576054 (Abdullah, $8,885, 94,652 mi) carries the identical description text — staged once as this LT record; Thursday must resolve the possible duplicate. RE-VERIFIED 2026-12-09: price cut $8,865 -> $8,465; discount now 35.6% vs $13,150 estimate. NOTE FOR PARENT: staged grade A- does not show the rubric's 90-100k mileage -1 step (base A, rel 3 -1, 94,442 mi -1, private +1 = B+ by the book); grade kept A- pending your review. UPDATE 2026-12-09: estimate corrected to the Dec 3, 2026 same-day median ($13,575) — the staged $13,150 figure was a single KBB private-party component, not the median; price cut $8,865 -> $8,465, re-verified live Dec 9, 2026. Estimate carried from Dec 3, 2026; price cut $8,865 -> $8,465, re-verified live Dec 9, 2026. RE-VERIFIED 2026-12-17: live, price cut $8,465 -> $8,280 (94,442 mi unchanged); discount recomputed against the carried $13,575 estimate. RE-VERIFIED 2026-12-24: live, unchanged at $8,280 / 94,442 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -1018,8 +2165,8 @@
       "2021 Malibu 1.5T — LSPI/piston-program proof by VIN/service records (guide caution for the 1.5T family)"
     ],
     "first_seen_at": "2026-11-25",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -1070,7 +2217,7 @@
       }
     ],
     "estimate_confidence": "Low",
-    "estimate_confidence_reason": "Multi-source same-day estimate, same-trim LT, 3+ same-cycle figures from 2+ providers; figure types mixed (Fair Purchase + private party + asking averages) and the KBB private-party vintage is Oct 23. Carried from Dec 3, 2026 (prior cycle); price cut $8,865 -> $8,465, re-verified live Dec 9, 2026. Estimate carried from 2026-12-03 (two+ cycles old), re-verified live Dec 17, 2026.",
+    "estimate_confidence_reason": "Multi-source same-day estimate, same-trim LT, 3+ same-cycle figures from 2+ providers; figure types mixed (Fair Purchase + private party + asking averages) and the KBB private-party vintage is Oct 23. Estimate carried from 2026-12-03 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "No CarMax figure is included in this estimate.",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "Priced $4,285 under the $13,150 estimate (32.6% under) — offer near ask if the paperwork lands; the lever is proof, not price. A near-identical twin listing (Abdullah, $8,885, 94,652 mi) carries the same description — ask which listing is the real car and why two exist before travelling. Clean title seller-stated: verify the physical title and run NICB/NMVTIS. The 1.5T needs the piston-program proof by VIN/service records before any deposit.",
@@ -1078,170 +2225,80 @@
     "representative_image_source": "Wikimedia Commons — 2019–2025 Chevrolet Malibu (facelift) (File: Chevrolet Malibu LT (IX, Facelift) – f 30092022.jpg)"
   },
   {
-    "url": "https://www.facebook.com/marketplace/item/1297800535869137/",
-    "year": 2024,
-    "make": "Hyundai",
-    "model": "Elantra",
-    "trim": "SE Sedan 4D",
-    "price": 10995,
-    "mileage": 70220,
+    "url": "https://www.facebook.com/marketplace/item/1528132369139271/",
+    "year": 2021,
+    "make": "Chevrolet",
+    "model": "Malibu",
+    "trim": "LT Sedan 4D",
+    "price": 10500,
+    "mileage": 52500,
     "location": "Houston, TX",
-    "seller": "Murad Abdulla (239 reviews, highly rated, joined 2013; dealer-flavoured ad copy)",
+    "seller": "Mohammed Janabi (31 reviews, joined 2018)",
     "hybrid": false,
     "android_auto": true,
     "reverse_cam": true,
     "lane_assist": null,
     "reliability_score": 3,
-    "market_value_estimate": 17050,
-    "discount_pct": 35.5,
+    "market_value_estimate": 13865,
+    "discount_pct": 24.3,
     "deal_flag": true,
     "pref_score": 2,
     "meets_criteria": true,
-    "notes": "NEW FIND 2026-12-17 (Thursday fresh sweep, Elantra screen): 2024 Elantra SE, $10,995, 70,220 mi, Houston, clean title stated, AA/camera seller-stated, listed 3 weeks ago. Same-day estimate $17,050 (median of OAV TX comparable SE 72,018 mi $15,630, KBB SE fair purchase $17,050, CarMax comparable SE 50k mi $18,998) — 35.5% under. Grade A-: base A, reliability 3 -1, no private-seller step (dealer-flavoured seller). CN7 reliability 3/5 per Dec 9 cross-check. AA + camera standard on all CN7 trims.",
+    "notes": "NEW 2026-12-23 (Malibu alternate-week sweep). Grade A-: base B+ (24.3% under), rel 3 -1, 52.5k +1, private +1. Malibu lower-preference: not headline while Corolla standouts exist. RE-VERIFIED 2026-12-24: live, unchanged at $10,500 / 52,500 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
-    "seller_type": "dealer",
+    "seller_type": "private",
     "grade": "A-",
-    "estimate_sources": "OAV comparable asking (SE, 72,018 mi, TX), KBB fair purchase (SE), CarMax comparable asking (SE, 50k mi)",
-    "engine": "2.0L Nu MPI I4",
-    "engine_evidence": "Seller states 2.0L 4-cylinder; CN7 SE gas = 2.0L Nu MPI",
-    "title_status": "clean-stated",
-    "title_evidence": "Seller states 'CLEAN TITLE' repeatedly; FB shows clear history",
+    "estimate_sources": "KBB 2021 Malibu LT Fair Purchase/Fair Market, CarGurus 2021 Malibu average (same-day check 2026-12-23); no CarMax figure",
+    "engine": "1.5L turbo + CVT (factory fit, 2021 Malibu LT)",
+    "engine_evidence": "Wireless AA standard all Malibu trims 2021+ (expert guide); camera standard.",
+    "title_status": "clear-history-only",
+    "title_evidence": "Structured: 2 owners, paid off, clear history, no significant damage. No title-brand statement. Listed 5 weeks ago.",
     "verification_blockers": [
-      "70,220 mi is high for a 2024 — verify odometer and service history",
-      "Seller has 239 reviews and dealer-style ad copy — confirm dealer vs private and any fees / out-the-door price",
-      "Open-recall check by VIN (2024 Elantra recall on record); IVT behaviour on test drive",
-      "Title clean stated — verify the physical title before money moves"
+      "Title brand unstated — verify clean title, name match, no lien",
+      "1.5T service/oil history, CVT behaviour on test drive",
+      "Listed 5 weeks — ask why unsold"
     ],
-    "first_seen_at": "2026-12-17",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "first_seen_at": "2026-12-23",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
     "price_history": [
       {
-        "date": "2026-12-17",
-        "price": 10995
+        "date": "2026-12-23",
+        "price": 10500
       }
     ],
     "estimate_components": [
       {
-        "provider": "OAV",
-        "figure": 15630,
-        "figure_type": "comparable-asking",
-        "date": "2026-12-17"
-      },
-      {
-        "provider": "KBB",
-        "figure": 17050,
+        "date": "2026-12-23",
+        "figure": 13300,
         "figure_type": "fair-purchase",
-        "date": "2026-12-17"
+        "provider": "KBB 2021 Malibu LT Fair Purchase Price"
       },
       {
-        "provider": "CarMax",
-        "figure": 18998,
-        "figure_type": "comparable-asking",
-        "date": "2026-12-17"
+        "date": "2026-12-23",
+        "figure": 13865,
+        "figure_type": "average-asking",
+        "provider": "CarGurus 2021 Malibu average price"
+      },
+      {
+        "date": "2026-12-23",
+        "figure": 14200,
+        "figure_type": "fair-purchase",
+        "provider": "KBB 2021 Malibu LT Fair Market Price"
       }
     ],
     "estimate_confidence": "Medium",
-    "estimate_confidence_reason": "Multi-source same-day, same trim; KBB typical-mileage and CarMax comparable has ~20k fewer miles.",
-    "estimate_carmax_note": "CarMax figure IS included: $18,998 comparable asking price (SE, 50k mi) — an asking price, not an offer; mileage-mismatched high input.",
+    "estimate_confidence_reason": "Multi-source same-day; CarGurus model-wide average.",
+    "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
     "listing_source": "Facebook Marketplace",
-    "negotiation_notes": "Priced $6,055 under the $17,050 estimate (35.5% under) with a clean title stated, but 70,220 miles is high for a 2024 — verify the odometer, service history and title in hand, and confirm whether dealer fees apply (239-review seller). The mileage is the negotiation point only if history is thin.",
-    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2021%20Hyundai%20Elantra%20Limited%20in%20Quartz%20White%2C%20front%20right.jpg?width=640",
-    "representative_image_source": "Wikimedia Commons — 2021–2023 Hyundai Elantra (File: 2021 Hyundai Elantra Limited in Quartz White, front right.jpg)"
-  },
-  {
-    "url": "https://www.facebook.com/marketplace/item/4630368720441397/",
-    "year": 2019,
-    "make": "Subaru",
-    "model": "Outback",
-    "trim": "2.5i Premium",
-    "price": 12999,
-    "mileage": 59000,
-    "location": "Sugar Land, TX",
-    "seller": "Bakr (dealer — Facebook Marketplace; 47 reviews; joined 2012)",
-    "hybrid": false,
-    "android_auto": true,
-    "reverse_cam": true,
-    "lane_assist": null,
-    "reliability_score": 4,
-    "market_value_estimate": 16844,
-    "discount_pct": 22.8,
-    "deal_flag": true,
-    "pref_score": 3,
-    "meets_criteria": true,
-    "notes": "NEW 2026-12-03 (fresh sweep): $12,999 is 22.8% under the $16,844 same-day estimate (median of KBB 2.5i Premium Fair Purchase $15,400, KBB 2.5i Premium private-party Good $14,400, Ridekick Premium typical asking $16,844, CarGurus 2019 Outback average asking $17,108, CarWhere all-trim median asking $17,794) — base B+ (18–25%), +1 for mileage ≤60,000; dealer seller, so no private bonus. MEETS all must-haves: AA standard on all 2019 Outbacks (matrix + Monroney window sticker); rear-vision camera standard (Monroney). Clean title stated, 1 owner, paid off, clear history. Listed 6 days ago. White exterior, black interior. AWD standard — a running-cost point in Houston, not a benefit. RE-VERIFIED 2026-12-09: live, unchanged at $12,999 / 59,000 mi, 1 owner, paid off. Estimate carried from Dec 3, 2026 (price unchanged; re-verified live Dec 9, 2026). RE-VERIFIED 2026-12-17: live, unchanged at $12,999 / 59,000 mi.",
-    "body_type": "Wagon",
-    "fuel": "Petrol",
-    "transmission": "Automatic",
-    "seller_type": "dealer",
-    "grade": "A-",
-    "estimate_sources": "KBB Fair Purchase Price, KBB private-party value, Ridekick average asking price, CarGurus average asking price, CarWhere average asking price",
-    "engine": "2.5L",
-    "engine_evidence": "FB25 2.5L BOXER — standard engine on the 2019 Outback 2.5i",
-    "title_status": "clean-stated",
-    "title_evidence": "Seller states 'Clean'; listing shows 'Clear history' and 'This vehicle is paid off'",
-    "verification_blockers": [
-      "Dealer seller (\"Finance Available\"; reviews call it \"this auto sale dealership\") — ask for the out-the-door price including any doc fee before travelling",
-      "Title brand stated as clean only in the short description — verify the physical title and run NICB/NMVTIS",
-      "Subaru CVT warranty-extension status by VIN — ask a Subaru dealer whether any 10yr/100k coverage remains (guide)",
-      "FB25 oil consumption — check oil level/history and commit to monthly dipstick checks (guide)"
-    ],
-    "first_seen_at": "2026-12-03",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
-    "listing_status": "live-verified",
-    "photo_urls": [],
-    "photo_checked_at": null,
-    "price_history": [
-      {
-        "date": "2026-12-03",
-        "price": 12999
-      }
-    ],
-    "estimate_components": [
-      {
-        "date": "2026-12-03",
-        "figure": 15400,
-        "figure_type": "fair-purchase",
-        "provider": "KBB"
-      },
-      {
-        "date": "2026-12-03",
-        "figure": 14400,
-        "figure_type": "private-party",
-        "provider": "KBB"
-      },
-      {
-        "date": "2026-12-03",
-        "figure": 16844,
-        "figure_type": "average-asking",
-        "provider": "Ridekick"
-      },
-      {
-        "date": "2026-12-03",
-        "figure": 17108,
-        "figure_type": "average-asking",
-        "provider": "CarGurus"
-      },
-      {
-        "date": "2026-12-03",
-        "figure": 17794,
-        "figure_type": "average-asking",
-        "provider": "CarWhere"
-      }
-    ],
-    "estimate_confidence": "Low",
-    "estimate_confidence_reason": "Multi-source same-day estimate, same-trim Premium on KBB and Ridekick; figure types mixed, CarWhere is an all-trim median, and this car at 59,000 mi is below typical mileage so the estimate may understate it slightly. Carried from Dec 3, 2026 (prior cycle); price unchanged, re-verified live Dec 9, 2026. Estimate carried from 2026-12-03 (two+ cycles old), re-verified live Dec 17, 2026.",
-    "estimate_carmax_note": "No CarMax figure — no CarMax offer-breakdown page found; retail listings only, not used.",
-    "listing_source": "Facebook Marketplace",
-    "negotiation_notes": "Priced $3,845 under the $16,844 estimate (22.8% under) at 59,000 miles — offer near ask if the paperwork lands; the lever is proof, not price. Dealer seller: pin down the out-the-door price and any doc fee in writing before travelling — the $12,999 is a cash price. Clean title stated: verify the physical title and run NICB/NMVTIS. At 59,000 miles the CVT fluid history is the question — ask for service records and check the oil level.",
-    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2018%20Subaru%20Outback%20(BS9%20MY18)%202.5i%20station%20wagon%20(2018-08-13)%2001.jpg?width=640",
-    "representative_image_source": "Wikimedia Commons — 2018 Subaru Outback 2.5i (BS9 MY18) (File: 2018 Subaru Outback (BS9 MY18) 2.5i station wagon (2018-08-13) 01.jpg)"
+    "negotiation_notes": "Priced $3,365 under the $13,865 estimate (24.3% under), listed 5 weeks, title brand unstated (clear history only) — Malibu is the lower-preference family, so this is a fallback, not a headline. Title brand first, then 1.5T oil/service history and CVT behaviour; the five-week listing age is modest leverage.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chevrolet%20Malibu%20LT%20%28IX%2C%20Facelift%29%20%E2%80%93%20f%2030092022.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2019–2025 Chevrolet Malibu (facelift) (File: Chevrolet Malibu LT (IX, Facelift) – f 30092022.jpg)"
   },
   {
     "url": "https://www.facebook.com/marketplace/item/4689577927985006/",
@@ -1263,7 +2320,7 @@
     "deal_flag": true,
     "pref_score": 3,
     "meets_criteria": true,
-    "notes": "NEW FIND 2026-12-09 (Thursday fresh sweep, Elantra screen 1): 2025 Elantra SE, $14,650, 27,000 mi, Houston, private, 1 owner, paid off, clear history, listed 2 weeks ago. (Not the staged 2024 Blue — different car, trim SE, model year 2025.) Same-day estimate $18,590 (median of KBB Fair Purchase $18,590, KBB private-party Very Good $17,440, Ridekick SE typical asking $19,957, CarMax SE asking $19,998 at 26k mi, OAV comparable $15,900 at 26,274 mi) — 21.2% under, deal_flag true. Grade A: base B+ from the 18-25% gap, reliability 3 -1, mileage <=60,000 +1, private seller +1; A+ not reached (reliability 3, not 5). CN7 reliability 3/5 per the Dec 9 cross-check (gas 2.0L). AA + reverse camera standard on all CN7 trims. UPDATE 2026-12-09: grade corrected A -> A- on the rubric recompute (base B+ at 21.2% under; rel 3 -1, mileage <=60,000 +1, private +1 = A-). RE-VERIFIED 2026-12-17: live, unchanged at $14,650 / 27,000 mi.",
+    "notes": "NEW FIND 2026-12-09 (Thursday fresh sweep, Elantra screen 1): 2025 Elantra SE, $14,650, 27,000 mi, Houston, private, 1 owner, paid off, clear history, listed 2 weeks ago. (Not the staged 2024 Blue — different car, trim SE, model year 2025.) Same-day estimate $18,590 (median of KBB Fair Purchase $18,590, KBB private-party Very Good $17,440, Ridekick SE typical asking $19,957, CarMax SE asking $19,998 at 26k mi, OAV comparable $15,900 at 26,274 mi) — 21.2% under, deal_flag true. Grade A: base B+ from the 18-25% gap, reliability 3 -1, mileage <=60,000 +1, private seller +1; A+ not reached (reliability 3, not 5). CN7 reliability 3/5 per the Dec 9 cross-check (gas 2.0L). AA + reverse camera standard on all CN7 trims. UPDATE 2026-12-09: grade corrected A -> A- on the rubric recompute (base B+ at 21.2% under; rel 3 -1, mileage <=60,000 +1, private +1 = A-). RE-VERIFIED 2026-12-17: live, unchanged at $14,650 / 27,000 mi. RE-VERIFIED 2026-12-24: live, unchanged at $14,650 / 27,000 mi.",
     "body_type": "sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -1281,8 +2338,8 @@
       "Title stated as clear history + paid off only — verify the physical title before money moves"
     ],
     "first_seen_at": "2026-12-09",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -1324,8 +2381,8 @@
         "provider": "OAV"
       }
     ],
-    "estimate_confidence": "Medium",
-    "estimate_confidence_reason": "Multi-source, current cycle; CarMax figure is a dealer asking price (named here, not a private-party value) and OAV is a single comparable. Estimate carried from 2026-12-09 (prior cycle), re-verified live Dec 17, 2026.",
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Multi-source, current cycle; CarMax figure is a dealer asking price (named here, not a private-party value) and OAV is a single comparable. Estimate carried from 2026-12-09 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "CarMax figure IS included: a 2025 Elantra SE asking $19,998 at 26k mi (CarMax LAX listing, named in estimate_components as figure_type asking) — a dealer asking price, not a private-party value.",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "21.2% under estimate at 27,000 mi — strong gap; move fast and verify paperwork rather than haggling hard. Title is clear-history + paid-off only — ask to see the physical title before any deposit. Confirm the 24V-308 recall does not apply by VIN (2025 build should be clear) and test IVT behaviour on the drive. Seller has 58 reviews and is highly rated — a good sign, but the ad is in Spanish; confirm all terms in person.",
@@ -1352,7 +2409,7 @@
     "deal_flag": true,
     "pref_score": 2,
     "meets_criteria": true,
-    "notes": "NEW 2026-12-08: IN FRAME on price/mileage but NOT gradeable: 2019 Forte, $9,000, 59,000 mi, listed 5 weeks ago, 1 owner. Seller states 'Money is still owed on this vehicle' and 'needs a little fixing up. Asking 9000 offers available'. Trim unstated, AA and camera unstated (the listing's fuel type reads 'Other'). Grade capped — no same-day estimate until the trim is known and the lien is resolved. Seller Jdorrion Smith, joined 2025. Not graded. RE-VERIFIED 2026-12-09: live, unchanged at $9,000 / 59,000 mi. UPDATE 2026-12-09: estimate restored from the Dec 3, 2026 board ($10,358, Nov 18 components, Low confidence — proxy-trim) — the Dec 8 staging file dropped it and the matrix AA/camera with it; re-verified live Dec 9, 2026, price/mileage unchanged; the lien stays a blocker. RE-VERIFIED 2026-12-17: live, unchanged at $9,000 / 59,000 mi.",
+    "notes": "NEW 2026-12-08: IN FRAME on price/mileage but NOT gradeable: 2019 Forte, $9,000, 59,000 mi, listed 5 weeks ago, 1 owner. Seller states 'Money is still owed on this vehicle' and 'needs a little fixing up. Asking 9000 offers available'. Trim unstated, AA and camera unstated (the listing's fuel type reads 'Other'). Grade capped — no same-day estimate until the trim is known and the lien is resolved. Seller Jdorrion Smith, joined 2025. Not graded. RE-VERIFIED 2026-12-09: live, unchanged at $9,000 / 59,000 mi. UPDATE 2026-12-09: estimate restored from the Dec 3, 2026 board ($10,358, Nov 18 components, Low confidence — proxy-trim) — the Dec 8 staging file dropped it and the matrix AA/camera with it; re-verified live Dec 9, 2026, price/mileage unchanged; the lien stays a blocker. RE-VERIFIED 2026-12-17: live, unchanged at $9,000 / 59,000 mi. RE-VERIFIED 2026-12-24: live, unchanged at $9,000 / 59,000 mi.",
     "body_type": "Sedan",
     "fuel": "Other",
     "transmission": "Automatic",
@@ -1370,8 +2427,8 @@
       "'Needs a little fixing up' (seller-stated) — condition unknown"
     ],
     "first_seen_at": "2026-11-05",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -1412,7 +2469,7 @@
       }
     ],
     "estimate_confidence": "Low",
-    "estimate_confidence_reason": "Trim is not stated, so LXS/FE-level figures are used (a proxy-trim estimate); the Edmunds input is its general guide. Carried from Nov 19, 2026 (prior cycle); price unchanged, re-verified live Nov 26, 2026. Carried from 2026-11-18 (two+ cycles old); price unchanged, re-verified live Dec 3, 2026. Carried from 2026-11-18 (two+ cycles old); price unchanged, re-verified live Dec 9, 2026.",
+    "estimate_confidence_reason": "Trim is not stated, so LXS/FE-level figures are used (a proxy-trim estimate); the Edmunds input is its general guide. Estimate carried from 2026-11-18 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "No CarMax figure is included in this estimate.",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "Money is still owed on this car — the lien must be cleared at purchase (payoff at the lender or through escrow) or the title cannot transfer cleanly; make that the first conversation, before price. 'Needs a little fixing up' with an unknown repair bill: get the fault list in writing and price the repairs off the $9,000 ask.",
@@ -1420,81 +2477,157 @@
     "representative_image_source": "Wikimedia Commons — 2019–2021 Kia Forte sedan (File: Kia Forte (BD) Washington DC Metro Area, USA (2).jpg)"
   },
   {
-    "url": "https://www.facebook.com/marketplace/item/1482906480575401/",
-    "year": 2021,
-    "make": "Hyundai",
-    "model": "Elantra",
-    "trim": "Trim not stated",
-    "price": 11500,
-    "mileage": 77223,
-    "location": "Houston, TX",
-    "seller": "Olufemi Adeola Odubanjo (20 reviews, joined 2007)",
+    "url": "https://www.facebook.com/marketplace/item/2008298623179192/",
+    "year": 2022,
+    "make": "Mazda",
+    "model": "CX-5",
+    "trim": "2.5 S",
+    "price": 14900,
+    "mileage": 72000,
+    "location": "Spring, TX",
+    "seller": "Jesus Machado (6 reviews, highly rated, joined 2009)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 4,
+    "market_value_estimate": 19700,
+    "discount_pct": 24.4,
+    "deal_flag": true,
+    "pref_score": 3,
+    "meets_criteria": true,
+    "notes": "CORRECTED 2026-12-18 deep check: listed as 2.5 S Premium but VIN trim code A = base 2.5 S (17in wheels in photo; no leather/moonroof/Bose/power liftgate). Estimate $19,700, 24.4% under, grade B+ (was A on wrong-trim estimate). Listed 10 weeks, auction-bought dealer car, clean title stated (Spanish), 2 owners, clear history per Marketplace. Exact-VIN web search: no auction/salvage footprint indexed. 2022 CX-5: 0 NHTSA recalls. Seller Jesus Machado 5.0/6 reviews, joined 2009, 6 listings incl. body parts — small dealer/body-shop pattern. OTD est $16,100-16,300 with TX tax/fees — over $15k cash cap at asking. RE-VERIFIED 2026-12-24: live, unchanged at $14,900 / 72,000 mi.",
+    "body_type": "SUV",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "dealer",
+    "grade": "B+",
+    "estimate_sources": "Deep check 2026-12-18: KBB base-trim fair purchase + Ridekick S asking, mileage-adjusted; original Premium-based $22,416 estimate superseded after VIN trim correction",
+    "engine": "2.5L Skyactiv-G non-turbo with cylinder deactivation (VIN engine code M)",
+    "engine_evidence": "VIN decode (NHTSA vPIC, check digit valid): 2022 CX-5 AWD, 2.5L gasoline, Hiroshima. Mazda VIN chart 2022: position 7 A=plain CX-5, B=Select, C=Preferred, D=Premium, E=Premium Plus; position 8 M=2.5 cylinder-deactivation non-turbo. Listing Premium label is wrong. AA/camera standard all 2022 trims.",
+    "title_status": "clean-stated",
+    "title_evidence": "Seller (Spanish): 'Vehiculo comprado en subasta con titulo limpio' (bought at auction, clean title); structured: 2 owners, paid off, clear history. VIN is printed in the listing (not stored per policy) — Thursday can VIN-check title/recalls from the listing itself.",
+    "verification_blockers": [
+      "Trim mislabelled Premium, actually base 2.5 S — price/negotiate as base, confirm cloth/no moonroof in person",
+      "Auction-bought, listed 10 weeks — verify title brand/name in hand, VIN plates match, why unsold",
+      "Out-the-door at asking ~$16.1-16.3k exceeds $15k cash cap — needs ~$1,100+ cut or budget exception",
+      "Pre-purchase inspection essential: auction history unknown, check paint/body repair, coolant/oil leaks, lights"
+    ],
+    "first_seen_at": "2026-12-18",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": "2026-12-18",
+    "price_history": [
+      {
+        "date": "2026-12-18",
+        "price": 14900
+      }
+    ],
+    "estimate_components": [
+      {
+        "provider": "KBB 2022 CX-5 2.5 S Fair Purchase (typical miles)",
+        "figure": 20000,
+        "figure_type": "fair-purchase",
+        "date": "2026-12-18"
+      },
+      {
+        "provider": "Ridekick 2022 CX-5 S typical asking",
+        "figure": 20884,
+        "figure_type": "average-asking",
+        "date": "2026-12-18"
+      },
+      {
+        "provider": "Mileage adjustment 72k vs typical ~50k at ~$680/10k",
+        "figure": -1400,
+        "figure_type": "range-low",
+        "date": "2026-12-18"
+      }
+    ],
+    "estimate_confidence": "Medium",
+    "estimate_confidence_reason": "Multi-source same-day, correct base trim now; mileage adjustment is estimated, asking inputs dominate. Estimate $19,700 is the mileage-adjusted figure (provider figures $20,000/$20,884 at typical miles, -$1,400 mileage adjustment), not the raw median of the unadjusted inputs — documented exception to the median rule.",
+    "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $4,800 under the $19,700 estimate (24.4% under), but it is a base 2.5 S listed as a Premium, auction-bought, and listed 10 weeks — negotiate as a base car, not a Premium, and on the out-the-door figure: at $14,900 asking, tax and fees push it over the $15,000 cash cap, so it needs roughly $1,100+ off or it breaks the frame. Title in hand and a PPI (auction history unknown) before any deposit.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mazda%20CX-5%20SKYACTIV-G%20165%20Newground%20%28II%2C%20Facelift%29%20%E2%80%93%20f%2014042024.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — Mazda CX-5 (KF facelift) (File: Mazda CX-5 SKYACTIV-G 165 Newground (II, Facelift) – f 14042024.jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/4758099407846914/",
+    "year": 2023,
+    "make": "Chevrolet",
+    "model": "Malibu",
+    "trim": "RS Sedan 4D",
+    "price": 11900,
+    "mileage": 47709,
+    "location": "Sugar Land, TX",
+    "seller": "Dealz N More (12 reviews, joined 2023)",
     "hybrid": false,
     "android_auto": true,
     "reverse_cam": true,
     "lane_assist": null,
     "reliability_score": 3,
-    "market_value_estimate": 14580,
-    "discount_pct": 21.1,
+    "market_value_estimate": 15480,
+    "discount_pct": 23.1,
     "deal_flag": true,
-    "pref_score": 2,
+    "pref_score": 3,
     "meets_criteria": true,
-    "notes": "NEW FIND 2026-12-17 (Thursday fresh sweep, Elantra screen): 2021 Elantra, trim unstated, $11,500, 77,223 mi, Houston, private, listed 17 hours ago, backup camera stated. Same-day proxy-trim estimate $14,580 (median of KBB SE fair purchase $13,750, Ridekick SE typical asking $14,580, CarMax comparable SE 86k mi $15,998) — 21.1% under, confidence Low. Grade B+: base B+, reliability 3 -1, private seller +1. AA standard on all CN7 trims, so the unstated trim does not block the must-have; camera standard.",
+    "notes": "NEW 2026-12-23. Grade B+: base B+ (23.1% under), rel 3 -1, 47.7k +1, dealer no step. Malibu lower-preference. RE-VERIFIED 2026-12-24: live, unchanged at $11,900 / 47,709 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
-    "seller_type": "private",
+    "seller_type": "dealer",
     "grade": "B+",
-    "estimate_sources": "KBB fair purchase (SE proxy trim), Ridekick SE typical asking, CarMax comparable asking (SE, 86k mi)",
-    "engine": "2.0L Nu MPI I4 (assumed gas)",
-    "engine_evidence": "Trim unstated; CN7 gas trims are 2.0L Nu MPI — confirm not Hybrid/N Line by VIN",
-    "title_status": "unknown",
-    "title_evidence": "No title statement in the listing (opened live 2026-12-17)",
+    "estimate_sources": "KBB 2023 Malibu RS Fair Purchase/resale, CarGurus 2023 Malibu average (same-day check 2026-12-23); no CarMax figure",
+    "engine": "1.5L turbo + CVT (factory fit, 2023 Malibu RS)",
+    "engine_evidence": "Wireless AA standard all trims 2021+; seller states wireless CarPlay. Camera standard.",
+    "title_status": "clean-stated",
+    "title_evidence": "Seller: 'CLEAN TITLE', 1 owner, paid off, clear history, inspection passed. Listed 5 days ago.",
     "verification_blockers": [
-      "Trim unstated — establish SE/SEL/Limited (estimate is SE-proxy) and confirm gas 2.0L, not Hybrid",
-      "Title brand unstated — clean title in hand before any deposit",
-      "Camera recall 24V879 + pretensioner 22V354 closures by VIN; key-start theft gate check",
-      "Listed 17 hours ago — verify still available"
+      "Dealer/flipper seller — confirm out-the-door cash price incl. fees",
+      "Verify clean title + history report",
+      "1.5T/CVT service history"
     ],
-    "first_seen_at": "2026-12-17",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "first_seen_at": "2026-12-23",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
     "price_history": [
       {
-        "date": "2026-12-17",
-        "price": 11500
+        "date": "2026-12-23",
+        "price": 11900
       }
     ],
     "estimate_components": [
       {
-        "provider": "KBB",
-        "figure": 13750,
+        "date": "2026-12-23",
+        "figure": 14800,
+        "figure_type": "resale",
+        "provider": "KBB 2023 Malibu RS resale value"
+      },
+      {
+        "date": "2026-12-23",
+        "figure": 15480,
         "figure_type": "fair-purchase",
-        "date": "2026-12-17"
+        "provider": "KBB 2023 Malibu RS Fair Purchase Price"
       },
       {
-        "provider": "Ridekick",
-        "figure": 14580,
+        "date": "2026-12-23",
+        "figure": 15994,
         "figure_type": "average-asking",
-        "date": "2026-12-17"
-      },
-      {
-        "provider": "CarMax",
-        "figure": 15998,
-        "figure_type": "comparable-asking",
-        "date": "2026-12-17"
+        "provider": "CarGurus 2023 Malibu average price"
       }
     ],
-    "estimate_confidence": "Low",
-    "estimate_confidence_reason": "Trim unstated — proxy-trim (SE) estimate; if SEL/Limited the true estimate is higher.",
-    "estimate_carmax_note": "CarMax figure IS included: $15,998 comparable asking price (SE, 86k mi) — an asking price, not an offer.",
+    "estimate_confidence": "Medium",
+    "estimate_confidence_reason": "Multi-source same-day; CarGurus model-wide.",
+    "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
     "listing_source": "Facebook Marketplace",
-    "negotiation_notes": "Priced $3,080 under a proxy-trim (SE) estimate (21.1% under) — if the car is actually an SEL or Limited the gap is bigger, so establish the trim before negotiating. Title is unstated: clean title in hand is the gating question, then the camera/pretensioner recall closures by VIN.",
-    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2021%20Hyundai%20Elantra%20Limited%20in%20Quartz%20White%2C%20front%20right.jpg?width=640",
-    "representative_image_source": "Wikimedia Commons — 2021–2023 Hyundai Elantra (File: 2021 Hyundai Elantra Limited in Quartz White, front right.jpg)"
+    "negotiation_notes": "Priced $3,580 under the $15,480 estimate (23.1% under) with a clean title stated, but a dealer/flipper seller in Sugar Land — negotiate the out-the-door cash price with fees in writing, verify the clean title and history report, and check 1.5T/CVT service history. Malibu lower-preference: a clean-title fallback, not a first call.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chevrolet%20Malibu%20LT%20%28IX%2C%20Facelift%29%20%E2%80%93%20f%2030092022.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2019–2025 Chevrolet Malibu (facelift) (File: Chevrolet Malibu LT (IX, Facelift) – f 30092022.jpg)"
   },
   {
     "url": "https://www.facebook.com/marketplace/item/1116812087830142/",
@@ -1516,7 +2649,7 @@
     "deal_flag": true,
     "pref_score": 2,
     "meets_criteria": true,
-    "notes": "IN FRAME and meets all must-haves on factory fit: 2019 Fusion Platinum, 2.0L EcoBoost (not the excluded 1.5L), SYNC 3 Android Auto standard on Platinum and standard rearview camera, 80,000 mi, $12,500 dealer sale, listed 4 weeks ago. Provisional same-day estimate $15,771 (median of Ridekick Titanium typical asking $15,771, CarResaleValue Titanium at-equal-miles $16,550 derived from the all-trim $14,900 at 80k plus the $1,650 trim premium, UseCarScout SEL average asking $14,478 as a proxy trim) — 20.7% under. Grade B provisional: base B+ from the gap, reliability 3.5 -1; dealer seller earns no private-seller step. Title NOT stated — the listing carries no title statement at all, so this car cannot ship as meets-criteria until the title is verified. Dealer listing (Lion Guti, joined 2025, financing language) — confirm the doc fee and the all-in cash before offering. RE-VERIFIED 2026-12-09: live, unchanged at $12,500 / 80,000 mi. UPDATE 2026-12-09: grade corrected B -> B+ on the rubric recompute (base B+ at 20.7% under, no step applies). RE-VERIFIED 2026-12-17: live, unchanged at $12,500 / 80,000 mi.",
+    "notes": "IN FRAME and meets all must-haves on factory fit: 2019 Fusion Platinum, 2.0L EcoBoost (not the excluded 1.5L), SYNC 3 Android Auto standard on Platinum and standard rearview camera, 80,000 mi, $12,500 dealer sale, listed 4 weeks ago. Provisional same-day estimate $15,771 (median of Ridekick Titanium typical asking $15,771, CarResaleValue Titanium at-equal-miles $16,550 derived from the all-trim $14,900 at 80k plus the $1,650 trim premium, UseCarScout SEL average asking $14,478 as a proxy trim) — 20.7% under. Grade B provisional: base B+ from the gap, reliability 3.5 -1; dealer seller earns no private-seller step. Title NOT stated — the listing carries no title statement at all, so this car cannot ship as meets-criteria until the title is verified. Dealer listing (Lion Guti, joined 2025, financing language) — confirm the doc fee and the all-in cash before offering. RE-VERIFIED 2026-12-09: live, unchanged at $12,500 / 80,000 mi. UPDATE 2026-12-09: grade corrected B -> B+ on the rubric recompute (base B+ at 20.7% under, no step applies). RE-VERIFIED 2026-12-17: live, unchanged at $12,500 / 80,000 mi. RE-VERIFIED 2026-12-24: live, unchanged at $12,500 / 80,000 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -1533,8 +2666,8 @@
       "Dealer sale — doc fee unknown; confirm the all-in cash total"
     ],
     "first_seen_at": "2026-12-07",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -1565,12 +2698,88 @@
       }
     ],
     "estimate_confidence": "Low",
-    "estimate_confidence_reason": "Provisional estimate — no Platinum-specific provider figure; median mixes a Titanium asking figure, a derived Titanium figure and an SEL proxy trim. Estimate carried from 2026-12-07 (prior cycle), re-verified live Dec 17, 2026.",
+    "estimate_confidence_reason": "Provisional estimate — no Platinum-specific provider figure; median mixes a Titanium asking figure, a derived Titanium figure and an SEL proxy trim. Estimate carried from 2026-12-07 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "No CarMax figure — no CarMax comparable obtained for this record.",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "Provisional $15,771 estimate is built on proxy-trim figures — treat the 20.7% gap as indicative, not bankable, and re-price on a Platinum-specific figure before offering. Title is unstated: ask for the title status and a photo of the title before any deposit. Dealer sale — pin down the doc fee and the all-in cash total; listed 4 weeks ago, so the car has sat and there may be room.",
     "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2019%20Ford%20Fusion%20Titanium%20Energi%2C%20front%202.29.20.jpg?width=640",
     "representative_image_source": "Wikimedia Commons — 2017–2020 Ford Fusion (facelift) (File: 2019 Ford Fusion Titanium Energi, front 2.29.20.jpg)"
+  },
+  {
+    "url": "https://www.facebook.com/marketplace/item/1633781808408540/",
+    "year": 2022,
+    "make": "Chevrolet",
+    "model": "Malibu",
+    "trim": "Trim not stated",
+    "price": 10999,
+    "mileage": 81994,
+    "location": "Sugar Land, TX",
+    "seller": "Naushad Velani (7 reviews, joined 2008)",
+    "hybrid": false,
+    "android_auto": true,
+    "reverse_cam": true,
+    "lane_assist": null,
+    "reliability_score": 3,
+    "market_value_estimate": 14150,
+    "discount_pct": 22.3,
+    "deal_flag": true,
+    "pref_score": 2,
+    "meets_criteria": true,
+    "notes": "NEW 2026-12-23. Grade B: base B+ (22.3% under proxy), rel 3 -1, 82k neutral, dealer no step. Malibu lower-preference. RE-VERIFIED 2026-12-24: live, unchanged at $10,999 / 81,994 mi.",
+    "body_type": "Sedan",
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seller_type": "dealer",
+    "grade": "B",
+    "estimate_sources": "KBB 2022 Malibu LS/LT Fair Purchase, CarGurus average (same-day check 2026-12-23); no CarMax figure",
+    "engine": "1.5L turbo (192 hp structured field; trim unstated)",
+    "engine_evidence": "Wireless AA standard all trims 2021+ regardless of trim; camera standard. Financing offered = dealer-type.",
+    "title_status": "clean-stated",
+    "title_evidence": "Seller: 'Clean title, low miles, financing available'; clear history. Listed 10 weeks ago.",
+    "verification_blockers": [
+      "Verify trim by VIN",
+      "Dealer cash out-the-door price",
+      "Clean title/history verification"
+    ],
+    "first_seen_at": "2026-12-23",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
+    "listing_status": "live-verified",
+    "photo_urls": [],
+    "photo_checked_at": null,
+    "price_history": [
+      {
+        "date": "2026-12-23",
+        "price": 10999
+      }
+    ],
+    "estimate_components": [
+      {
+        "date": "2026-12-23",
+        "figure": 13450,
+        "figure_type": "fair-purchase",
+        "provider": "KBB 2022 Malibu LS Fair Purchase Price"
+      },
+      {
+        "date": "2026-12-23",
+        "figure": 14150,
+        "figure_type": "fair-purchase",
+        "provider": "KBB 2022 Malibu LT Fair Purchase Price"
+      },
+      {
+        "date": "2026-12-23",
+        "figure": 15257,
+        "figure_type": "average-asking",
+        "provider": "CarGurus 2022 Malibu average price"
+      }
+    ],
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Trim unstated — LS/LT proxy estimate.",
+    "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
+    "listing_source": "Facebook Marketplace",
+    "negotiation_notes": "Priced $3,151 under a proxy-trim estimate (22.3% under), trim unstated, dealer seller, listed 10 weeks — establish the trim by VIN and the out-the-door cash price before negotiating; the estimate assumes LS/LT. Clean title stated: verify it. Malibu lower-preference, weakest of the new Malibus.",
+    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chevrolet%20Malibu%20LT%20%28IX%2C%20Facelift%29%20%E2%80%93%20f%2030092022.jpg?width=640",
+    "representative_image_source": "Wikimedia Commons — 2019–2025 Chevrolet Malibu (facelift) (File: Chevrolet Malibu LT (IX, Facelift) – f 30092022.jpg)"
   },
   {
     "url": "https://www.facebook.com/marketplace/item/1965187281523996/",
@@ -1592,7 +2801,7 @@
     "deal_flag": true,
     "pref_score": 4,
     "meets_criteria": true,
-    "notes": "NEW FIND 2026-12-09 (Thursday fresh sweep, Outback screen 1): 2019 Outback 2.5i Premium, $14,500, 30,000 mi, Houston, private, clean title stated, clear history, 1 owner implied. Same-day estimate $16,200 (median of KBB Fair Purchase $15,020, KBB private-party Very Good $14,380, HonestCarValue private-party midpoint $16,200, Ridekick Premium typical asking $16,416, UseCarScout Premium average asking $18,175) — 10.5% under, deal_flag true. Grade B+: base C+ from the 7-12% gap, mileage <=60,000 +1, private seller +1; A+ not reached (reliability 4, not 5). AA + reverse camera matrix-confirmed (2019 Outback: AA standard all trims; camera standard). UPDATE 2026-12-09: grade corrected B+ -> B on the rubric recompute (10.5% under is base C+; +1 mileage <=60,000, +1 private seller = B). RE-VERIFIED 2026-12-17: live, unchanged at $14,500 / 30,000 mi.",
+    "notes": "NEW FIND 2026-12-09 (Thursday fresh sweep, Outback screen 1): 2019 Outback 2.5i Premium, $14,500, 30,000 mi, Houston, private, clean title stated, clear history, 1 owner implied. Same-day estimate $16,200 (median of KBB Fair Purchase $15,020, KBB private-party Very Good $14,380, HonestCarValue private-party midpoint $16,200, Ridekick Premium typical asking $16,416, UseCarScout Premium average asking $18,175) — 10.5% under, deal_flag true. Grade B+: base C+ from the 7-12% gap, mileage <=60,000 +1, private seller +1; A+ not reached (reliability 4, not 5). AA + reverse camera matrix-confirmed (2019 Outback: AA standard all trims; camera standard). UPDATE 2026-12-09: grade corrected B+ -> B on the rubric recompute (10.5% under is base C+; +1 mileage <=60,000, +1 private seller = B). RE-VERIFIED 2026-12-17: live, unchanged at $14,500 / 30,000 mi. RE-VERIFIED 2026-12-24: live, unchanged at $14,500 / 30,000 mi.",
     "body_type": "wagon",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -1609,8 +2818,8 @@
       "Seller states clean title — verify the physical title before money moves"
     ],
     "first_seen_at": "2026-12-09",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -1652,179 +2861,13 @@
         "provider": "UseCarScout"
       }
     ],
-    "estimate_confidence": "Medium",
-    "estimate_confidence_reason": "Multi-source, current cycle; HonestCarValue midpoint and UseCarScout figure are model-wide / mileage-mismatched proxies. Estimate carried from 2026-12-09 (prior cycle), re-verified live Dec 17, 2026.",
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Multi-source, current cycle; HonestCarValue midpoint and UseCarScout figure are model-wide / mileage-mismatched proxies. Estimate carried from 2026-12-09 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "No CarMax figure — no CarMax comparable obtained for this record.",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "Only 10.5% under estimate — modest gap, limited price leverage; lead with paperwork readiness rather than a lowball. 30,000 mi on a 2019 is very low — verify the odometer and service history in person before negotiating. Clean title stated — ask to see the title in hand before any deposit; confirm the CVT warranty-extension status by VIN with a Subaru dealer. PPI: CVT fluid-service evidence and oil-level check (FB25 oil consumption, guide).",
     "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2018%20Subaru%20Outback%20(BS9%20MY18)%202.5i%20station%20wagon%20(2018-08-13)%2001.jpg?width=640",
     "representative_image_source": "Wikimedia Commons — 2018 Subaru Outback 2.5i (BS9 MY18) (File: 2018 Subaru Outback (BS9 MY18) 2.5i station wagon (2018-08-13) 01.jpg)"
-  },
-  {
-    "url": "https://www.facebook.com/marketplace/item/1166646402983744/",
-    "year": 2019,
-    "make": "Hyundai",
-    "model": "Tucson",
-    "trim": "SE Sport Utility 4D",
-    "price": 10995,
-    "mileage": 81500,
-    "location": "Spring, TX",
-    "seller": "Valen Arias (7 reviews, joined 2024; dealer-flavoured ad copy)",
-    "hybrid": false,
-    "android_auto": true,
-    "reverse_cam": true,
-    "lane_assist": null,
-    "reliability_score": 3,
-    "market_value_estimate": 13286,
-    "discount_pct": 17.2,
-    "deal_flag": true,
-    "pref_score": 2,
-    "meets_criteria": true,
-    "notes": "NEW FIND 2026-12-17 (Thursday fresh sweep, Tucson screen): 2019 Tucson SE SUV, $10,995, 81,500 mi, Spring, 2.0L Nu, AA/camera seller-stated, clear history, listed 6 weeks ago. Same-day estimate $13,286 (median of KBB SE fair purchase $11,650, Ridekick SE typical asking $13,286, CarMax comparable SE 79,847 mi $14,998) — 17.2% under. Grade B-: base B, reliability 3 -1, no private-seller step. Tucson gate (2026-11-07): 2019-2021 Nu 2.0L eligible rel 3, Theta II excluded; AA standard all trims 2019+.",
-    "body_type": "SUV",
-    "fuel": "Petrol",
-    "transmission": "Automatic",
-    "seller_type": "dealer",
-    "grade": "B-",
-    "estimate_sources": "KBB fair purchase (SE), Ridekick SE typical asking, CarMax comparable asking (SE, 79,847 mi)",
-    "engine": "2.0L Nu GDI I4",
-    "engine_evidence": "Seller states 2.0L 4-cylinder; 2019 Tucson SE = 2.0L Nu (2.4L Theta II is SEL and above, excluded)",
-    "title_status": "unknown",
-    "title_evidence": "No title statement in the listing (opened live 2026-12-17); FB shows clear history",
-    "verification_blockers": [
-      "Title brand unstated — clean title in hand before any deposit",
-      "Confirm 2.0L Nu engine by VIN — a 2.4L Theta II car is excluded outright",
-      "Dealer-flavoured seller — confirm fees / out-the-door price",
-      "ABS-module recall applicability by VIN; oil level/history (Nu GDI)"
-    ],
-    "first_seen_at": "2026-12-17",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
-    "listing_status": "live-verified",
-    "photo_urls": [],
-    "photo_checked_at": null,
-    "price_history": [
-      {
-        "date": "2026-12-17",
-        "price": 10995
-      }
-    ],
-    "estimate_components": [
-      {
-        "provider": "KBB",
-        "figure": 11650,
-        "figure_type": "fair-purchase",
-        "date": "2026-12-17"
-      },
-      {
-        "provider": "Ridekick",
-        "figure": 13286,
-        "figure_type": "average-asking",
-        "date": "2026-12-17"
-      },
-      {
-        "provider": "CarMax",
-        "figure": 14998,
-        "figure_type": "comparable-asking",
-        "date": "2026-12-17"
-      }
-    ],
-    "estimate_confidence": "Medium",
-    "estimate_confidence_reason": "Multi-source same-day, same trim, CarMax mileage matches; KBB/Ridekick typical-mileage, wide spread.",
-    "estimate_carmax_note": "CarMax figure IS included: $14,998 comparable asking price (SE, 79,847 mi) — an asking price, not an offer.",
-    "listing_source": "Facebook Marketplace",
-    "negotiation_notes": "Priced $2,291 under the $13,286 estimate (17.2% under) — a modest gap on a dealer-flavoured listing with no title statement. Negotiate the out-the-door price, require the clean title in hand, and confirm it is the 2.0L Nu (SE) and not a 2.4L Theta II car before travelling to Spring.",
-    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2019_Hyundai_Tucson.jpg?width=640",
-    "representative_image_source": "Wikimedia Commons — 2019 Hyundai Tucson facelift (3rd generation TL) (File: 2019 Hyundai Tucson.jpg)"
-  },
-  {
-    "url": "https://www.facebook.com/marketplace/item/1139563495704410/",
-    "year": 2019,
-    "make": "Mazda",
-    "model": "Mazda3",
-    "trim": "Trim not stated",
-    "price": 9995,
-    "mileage": 99000,
-    "location": "Houston, TX",
-    "seller": "Rabi Maharaj (7 reviews, joined 2016)",
-    "hybrid": false,
-    "android_auto": null,
-    "reverse_cam": true,
-    "lane_assist": null,
-    "reliability_score": 3,
-    "market_value_estimate": 14050,
-    "discount_pct": 28.9,
-    "deal_flag": true,
-    "pref_score": 2,
-    "meets_criteria": false,
-    "notes": "NEW 2026-12-16, listed 4 weeks ago, cash only. Estimate $14,050 median (not mileage-adjusted) — 28.9% under on paper. PROVISIONAL grade C+: economics A-range but AA/trim unconfirmed caps at C+. RE-VERIFIED 2026-12-17: live, unchanged at $9,995 / 99,000 mi.",
-    "body_type": "Sedan",
-    "fuel": "Petrol",
-    "transmission": "Automatic",
-    "seller_type": "private",
-    "grade": "C+",
-    "estimate_sources": "KBB base/Select/Preferred, CarGurus average, CarResaleValue typical (same-day check 2026-12-16); no CarMax figure",
-    "engine": "2.5L (factory fit, all 2019 sedan trims)",
-    "engine_evidence": "Trim unstated; seller claims 'fully loaded, nav' (suggests Select+, inference only). Base sedan has no AA. Camera standard 2019+.",
-    "title_status": "paid-off-only",
-    "title_evidence": "Structured: 1 owner, paid off, clear history. No clean-title statement in text.",
-    "verification_blockers": [
-      "Trim unstated: establish Select+ vs base (AA) and plug-test; 'fully loaded, nav' is seller claim only",
-      "99,000 mi — at frame edge; verify odometer",
-      "Clean title never stated — title brand/name match",
-      "2019 recalls 19V-497 / 19V-907 by VIN; cylinder-deactivation rocker-arm check"
-    ],
-    "first_seen_at": "2026-12-16",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
-    "listing_status": "live-verified",
-    "photo_urls": [],
-    "photo_checked_at": null,
-    "price_history": [
-      {
-        "date": "2026-12-16",
-        "price": 9995
-      }
-    ],
-    "estimate_components": [
-      {
-        "provider": "KBB 2019 Mazda3 Sedan Fair Purchase",
-        "figure": 13500,
-        "figure_type": "fair-purchase",
-        "date": "2026-12-16"
-      },
-      {
-        "provider": "KBB 2019 Mazda3 Select Fair Purchase",
-        "figure": 14050,
-        "figure_type": "fair-purchase",
-        "date": "2026-12-16"
-      },
-      {
-        "provider": "KBB 2019 Mazda3 Preferred Fair Purchase",
-        "figure": 13800,
-        "figure_type": "fair-purchase",
-        "date": "2026-12-16"
-      },
-      {
-        "provider": "CarGurus 2019 Mazda3 average price (model-wide)",
-        "figure": 16702,
-        "figure_type": "average-asking",
-        "date": "2026-12-16"
-      },
-      {
-        "provider": "CarResaleValue 2019 Mazda3 typical asking",
-        "figure": 17500,
-        "figure_type": "average-asking",
-        "date": "2026-12-16"
-      }
-    ],
-    "estimate_confidence": "Low",
-    "estimate_confidence_reason": "Trim unstated and estimate not mileage-adjusted for 99k mi — proxy estimate.",
-    "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
-    "listing_source": "Facebook Marketplace",
-    "negotiation_notes": "Headline 28.9% under estimate is not mileage-adjusted for 99,000 miles, so treat the gap as overstated. Trim and title brand are both unstated — establish Select-or-above trim, plug-test Android Auto, and see the physical title before any offer; cash-only seller, so paperwork readiness is the lever.",
-    "representative_image": "https://commons.wikimedia.org/wiki/Special:FilePath/2024_Mazda3_%28BP%29_G20_Evolve_sedan%2C_Verdun%2C_South_Australia_2024-03-07.jpg?width=640",
-    "representative_image_source": "Wikimedia Commons — 2024 Mazda3 (BP) G20 Evolve sedan (File: 2024 Mazda3 (BP) G20 Evolve sedan, Verdun, South Australia 2024-03-07.jpg)"
   },
   {
     "url": "https://www.facebook.com/marketplace/item/2263115841157539/",
@@ -1846,7 +2889,7 @@
     "deal_flag": true,
     "pref_score": 3,
     "meets_criteria": false,
-    "notes": "Must-haves UNCONFIRMED — trim unstated, so AA cannot be matrix-confirmed (Sport has no AA; Touring+ does) and the seller states nothing about AA or camera. Grade capped at C+ until trim/AA/camera confirmed, so the estimate below rests on proxy-trim figures. Dealer-style ad (financing, shipping, 'new inventory & deals', TikTok) under a personal name. Listed 9 weeks ago. Re-verified live Nov 12, 2026: still $14,900 / 87,052 mi. Seller type corrected to dealer: the ad is a dealer operation (financing, shipping, 'new inventory & deals', TikTok) under a personal name. Market estimate $19,442 = median of KBB 2021 Touring resale $14,300 (Nov 11, proxy trim), CarGurus 2021 average asking $19,506 and $19,442. Grade C+: computed B+ before the unconfirmed-must-have cap. Re-verified live Nov 18, 2026 at $14,900 / 87,052 mi. Fresh estimate $19,442 (median of the provider figures in estimate_components) — 23.4% under, grade C+. Re-verified live 2026-11-19 at $14900 / 87,052 mi. FLAG parent: Android Auto still unconfirmed (trim unstated, dealer template listing); reverse camera federal-rule basis (2021) only. Estimate carried from Nov 18, 2026 (price unchanged; re-verified live Nov 19, 2026). Estimate carried from Nov 19, 2026 (price unchanged; re-verified live Nov 26, 2026). Re-verified live 2026-12-02 at $14,900 / 87,052 mi. Estimate carried from Nov 18, 2026 (price unchanged; re-verified live Dec 2, 2026). Listed 12 weeks ago now. RE-VERIFIED 2026-12-09: live, unchanged at $14,900 / 87,052 mi. Estimate carried from 2026-11-12 (price unchanged; re-verified live Dec 9, 2026). RE-VERIFIED 2026-12-17: live, unchanged at $14,900 / 87,052 mi.",
+    "notes": "Must-haves UNCONFIRMED — trim unstated, so AA cannot be matrix-confirmed (Sport has no AA; Touring+ does) and the seller states nothing about AA or camera. Grade capped at C+ until trim/AA/camera confirmed, so the estimate below rests on proxy-trim figures. Dealer-style ad (financing, shipping, 'new inventory & deals', TikTok) under a personal name. Listed 9 weeks ago. Re-verified live Nov 12, 2026: still $14,900 / 87,052 mi. Seller type corrected to dealer: the ad is a dealer operation (financing, shipping, 'new inventory & deals', TikTok) under a personal name. Market estimate $19,442 = median of KBB 2021 Touring resale $14,300 (Nov 11, proxy trim), CarGurus 2021 average asking $19,506 and $19,442. Grade C+: computed B+ before the unconfirmed-must-have cap. Re-verified live Nov 18, 2026 at $14,900 / 87,052 mi. Fresh estimate $19,442 (median of the provider figures in estimate_components) — 23.4% under, grade C+. Re-verified live 2026-11-19 at $14900 / 87,052 mi. FLAG parent: Android Auto still unconfirmed (trim unstated, dealer template listing); reverse camera federal-rule basis (2021) only. Estimate carried from Nov 18, 2026 (price unchanged; re-verified live Nov 19, 2026). Estimate carried from Nov 19, 2026 (price unchanged; re-verified live Nov 26, 2026). Re-verified live 2026-12-02 at $14,900 / 87,052 mi. Estimate carried from Nov 18, 2026 (price unchanged; re-verified live Dec 2, 2026). Listed 12 weeks ago now. RE-VERIFIED 2026-12-09: live, unchanged at $14,900 / 87,052 mi. Estimate carried from 2026-11-12 (price unchanged; re-verified live Dec 9, 2026). RE-VERIFIED 2026-12-17: live, unchanged at $14,900 / 87,052 mi. RE-VERIFIED 2026-12-24: live, unchanged at $14,900 / 87,052 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -1864,8 +2907,8 @@
       "Dealer-style ad (financing, shipping, inventory, TikTok) under a personal name; seller joined Facebook in 2026"
     ],
     "first_seen_at": "2026-11-11",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -1896,7 +2939,7 @@
       }
     ],
     "estimate_confidence": "Low",
-    "estimate_confidence_reason": "Carried proxy-trim estimate from Nov 12, 2026 (two cycles old); trim is not stated. Carried from Nov 19, 2026 (prior cycle); price unchanged, re-verified live Nov 26, 2026. Carried from 2026-11-12 (two+ cycles old); price unchanged, re-verified live Dec 9, 2026.",
+    "estimate_confidence_reason": "Carried proxy-trim estimate from Nov 12, 2026 (two cycles old); trim is not stated. Estimate carried from 2026-11-12 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "No CarMax figure is included in this estimate.",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "Dealer car with the trim unstated — the trim decides whether it even has Android Auto (Sport has none, Touring+ does), so confirm the trim on the car before discussing price. Then negotiate out-the-door with the doc fee in writing. The ad is dealer-style under a personal name; verify the seller's lot and title in person.",
@@ -1923,7 +2966,7 @@
     "deal_flag": true,
     "pref_score": 2,
     "meets_criteria": false,
-    "notes": "NEW 2026-12-16, first Mazda3 listing sweep. Estimate $14,050 median — 12.5% under. PROVISIONAL grade C+: base B, rel 3 -1, private +1, capped C+ until AA/trim confirmed. RE-VERIFIED 2026-12-17: live, unchanged at $12,300 / 66,700 mi.",
+    "notes": "NEW 2026-12-16, first Mazda3 listing sweep. Estimate $14,050 median — 12.5% under. PROVISIONAL grade C+: base B, rel 3 -1, private +1, capped C+ until AA/trim confirmed. RE-VERIFIED 2026-12-17: live, unchanged at $12,300 / 66,700 mi. RE-VERIFIED 2026-12-24: live, unchanged at $12,300 / 66,700 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -1941,8 +2984,8 @@
       "Title in hand / name match"
     ],
     "first_seen_at": "2026-12-16",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -1985,7 +3028,7 @@
       }
     ],
     "estimate_confidence": "Low",
-    "estimate_confidence_reason": "Trim unstated — proxy-trim estimate; model-wide asking inputs included.",
+    "estimate_confidence_reason": "Trim unstated — proxy-trim estimate; model-wide asking inputs included. Estimate carried from 2026-12-16 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "Only 12.5% under a proxy-trim estimate and listed 13 weeks — the trim decides everything: a base sedan has no Android Auto and is worth less to this search than the estimate assumes. Establish the trim (wheels, leatherette, dual-zone) and plug-test before negotiating; if it is a base car, walk or price it as a no-AA car.",
@@ -2012,7 +3055,7 @@
     "deal_flag": false,
     "pref_score": 2,
     "meets_criteria": true,
-    "notes": "NEW 2026-12-16, listed 6 days ago, dealer. Estimate $15,628 median — 4.0% under. Grade D+: base C, rel 3.5 -1, 90-100k mi -1, dealer no point. In frame but weak value. RE-VERIFIED 2026-12-17: live, unchanged at $14,997 / 91,852 mi. UPDATE 2026-12-17: grade corrected D+ -> C- on the rubric recompute (reliability 3.5 neutral) and meets_criteria corrected to true (price/miles/AA/camera all pass; dealer fees are a blocker, not a criteria fail).",
+    "notes": "NEW 2026-12-16, listed 6 days ago, dealer. Estimate $15,628 median — 4.0% under. Grade D+: base C, rel 3.5 -1, 90-100k mi -1, dealer no point. In frame but weak value. RE-VERIFIED 2026-12-17: live, unchanged at $14,997 / 91,852 mi. UPDATE 2026-12-17: grade corrected D+ -> C- on the rubric recompute (reliability 3.5 neutral) and meets_criteria corrected to true (price/miles/AA/camera all pass; dealer fees are a blocker, not a criteria fail). RE-VERIFIED 2026-12-24: live, unchanged at $14,997 / 91,852 mi.",
     "body_type": "Sedan",
     "fuel": "Petrol",
     "transmission": "Automatic",
@@ -2030,8 +3073,8 @@
       "AWD tyre match"
     ],
     "first_seen_at": "2026-12-16",
-    "last_seen_at": "2026-12-17",
-    "last_verified_at": "2026-12-17",
+    "last_seen_at": "2026-12-24",
+    "last_verified_at": "2026-12-24",
     "listing_status": "live-verified",
     "photo_urls": [],
     "photo_checked_at": null,
@@ -2067,8 +3110,8 @@
         "date": "2026-12-16"
       }
     ],
-    "estimate_confidence": "Medium",
-    "estimate_confidence_reason": "Multi-source same-day; one model-wide proxy input.",
+    "estimate_confidence": "Low",
+    "estimate_confidence_reason": "Multi-source same-day; one model-wide proxy input. Estimate carried from 2026-12-16 (older than prior cycle; confidence Low), re-verified live Dec 24, 2026.",
     "estimate_carmax_note": "No CarMax figure included (CarMax inventory unreadable via web access, Phase 3 finding).",
     "listing_source": "Facebook Marketplace",
     "negotiation_notes": "Only 4.0% under estimate at $14,997 before dealer fees — weak value against the private cars on the board. Negotiate on the out-the-door figure, not the asking price, and require CVT fluid-service evidence; if fees push it over $15,000 all-in, the frame says walk.",
