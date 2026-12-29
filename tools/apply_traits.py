@@ -19,7 +19,7 @@ if 'class="trait"' in doc:
 
 by_item = {}
 for r in recs:
-    m = re.search(r'/marketplace/item/(\d+)/', r['url'])
+    m = re.search(r'/marketplace/item/(\d+)', r['url'])
     by_item[m.group(1)] = r
 
 # ---------- glyphs (24x24 stroke icons, currentColor) ----------
@@ -77,10 +77,10 @@ def img_label(r):
 # ---------- per-card transforms ----------
 card_re = re.compile(r'<article class="card".*?</article>', re.S)
 cards = card_re.findall(doc)
-assert len(cards) == len(recs) == 47, f'card count {len(cards)}'
+assert len(cards) == len(recs), f'card count {len(cards)} != records {len(recs)}'
 
 def fix_card(block):
-    m = re.search(r'/marketplace/item/(\d+)/', block)
+    m = re.search(r'/marketplace/item/(\d+)', block)
     r = by_item[m.group(1)]
     # opening tag: seller/rel data attrs + hybrid value from record
     tag_end = block.index('>')

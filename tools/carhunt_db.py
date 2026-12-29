@@ -173,10 +173,13 @@ def cmd_verify(args) -> int:
     if tmp.exists():
         tmp.unlink()
     conn = connect(tmp)
-    import_board(conn, records)
-    back = export_board(conn)
-    conn.close()
-    tmp.unlink()
+    try:
+        import_board(conn, records)
+        back = export_board(conn)
+    finally:
+        conn.close()
+        if tmp.exists():
+            tmp.unlink()
     deep_ok = back == records
     byte_ok = canonical_dumps(back).encode("utf-8") == raw
     print(f"records: {len(records)}  deep-equal: {deep_ok}  byte-identical: {byte_ok}")
@@ -206,7 +209,7 @@ def cmd_stage_import(args) -> int:
             print(f"skip {f.name}: {e}")
             continue
         if isinstance(data, dict):
-            data = data.get("listings", [])
+            data = data.get("records") or data.get("listings") or []
         date = f.stem  # staging files are named YYYY-MM-DD.json
         for rec in data:
             if not isinstance(rec, dict) or not rec.get("url"):
