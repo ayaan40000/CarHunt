@@ -143,7 +143,12 @@ def export_board(conn: sqlite3.Connection):
 
 
 def load_json(path: Path):
-    return json.loads(path.read_text(encoding="utf-8"))
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if isinstance(data, dict):  # tolerate {"records": [...]} wrappers
+        for k in ("records", "listings"):
+            if isinstance(data.get(k), list):
+                return data[k]
+    return data
 
 
 def cmd_import_board(args) -> int:
@@ -168,7 +173,7 @@ def cmd_verify(args) -> int:
     field for field (deep equality) and byte for byte (canonical format)."""
     src_path = Path(args.json)
     raw = src_path.read_bytes()
-    records = json.loads(raw)
+    records = load_json(src_path)  # wrapper unwraps; byte check then flags drift
     tmp = Path(args.db + ".verify-tmp")
     if tmp.exists():
         tmp.unlink()

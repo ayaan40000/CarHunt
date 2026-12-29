@@ -6,14 +6,39 @@ data/listings.json (the DB export). Idempotency-guarded: refuses to run twice.
 Preserves every METHOD.md contract block: app-link script, inline manifest,
 icon/manifest head links, Finalists tab + Phase 1/2 script, data stamp (moved
 to one line; full run notes preserved verbatim in the FAQ 'About this board'
-section). Run: python3 tools/apply_traits.py
+section).
+
+ONE-OFF transform, not a Thursday step: build-thursday.py now emits the
+trait chips (with glyphs), rep images and negotiation blocks itself, so
+running this after a builder rebuild only trips the guard below. Use
+--check to confirm the board already carries traits; run the transform
+only on a board that has none. CLI only (importing executes it).
+Usage: python3 tools/apply_traits.py [--repo PATH] [--check]
 """
 import json, re, sys, html as htmllib
 
 BASE = '/home/hatch/workspace/reserved-1'
+_args = sys.argv[1:]
+if _args in (['-h'], ['--help']):
+    print(__doc__); sys.exit(0)
+if '--repo' in _args:
+    _i = _args.index('--repo')
+    if _i + 1 >= len(_args): sys.exit('ABORT: --repo needs a path')
+    BASE = _args[_i + 1]; del _args[_i:_i + 2]
+_check = _args == ['--check']
+if _args and not _check:
+    sys.exit(f'ABORT: unknown args {_args} (see --help)')
 recs = json.load(open(f'{BASE}/data/listings.json'))
+if isinstance(recs, dict):
+    recs = recs.get('records') or recs.get('listings') or []
+recs = [r for r in recs if not r.get('excluded')]  # excluded never ship/card
 doc = open(f'{BASE}/index.html').read()
 
+if _check:
+    print(f"traits present: {'class=\"trait\"' in doc} "
+          f"chips={doc.count('class=\"trait\"')} cards={doc.count('<article class=\"card\"')} "
+          f"records={len(recs)}")
+    sys.exit(0)
 if 'class="trait"' in doc:
     sys.exit('ABORT: trait chips already present (transform already applied)')
 
