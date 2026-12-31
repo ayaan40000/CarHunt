@@ -1,5 +1,11 @@
 # CarHunt — Changelog
 
+## 2026-12-31 — Thursday full update
+
+- Week's 20 staged non-excluded candidates re-opened live on the Pi browser: 18 live, 2 sold/dropped (2023 Civic Sport $12,250, 2021 Mazda3 $8,800). Fresh Tier A sweep of stale families (CR-V/RAV4/Sportage/Forester/Camry/Optima, SRP-first): two new Camrys ship title-unverified (2022 SE $14,800/66,350 mi A-, 2021 LE $13,800/94,000 mi B, Low estimate confidence); RAV4 salvage, Sportage/Forester over miles, CR-V 1.5T/bait, Optima Theta II — all excluded. Carvana/government/repo screens: 0 in-frame. 18 listings publish, 7 meeting all must-haves; board ships only this week's verified set (Dec 24 cars not re-verified drop off).
+- Finalists (meets-criteria, grade then discount): 2023 Tucson SEL Plus (A, 32.7% under, price cut $14,900→$14,500), 2020 Elantra SEL (A, 27.4%, VIN recall 21V-301 conditional), 2023 Forte LXS $9,900 (A, 25.3%). Held out of Finalists by meets-criteria: Forte LXS cut to $9,500 (title unstated), Forte "EX" $7,900 (trim nonexistent), Corolla LE, Camrys.
+- 2019 CX-5 held Dec 24 ships C+ with Dec 31 Touring-proxy estimate $15,900 (12.3% under, Low confidence). Two grade-F cars (2018 Mazda6 Touring, 2019 Legacy) do not ship. Excluded this week: 36 staged records (rebuilt/salvage, over-100k, excluded engines). No Sienna Hybrid/Carnival Hybrid in frame. Finalists/FAQ/Visual regenerated; DB round-trip verify passes (18 records).
+
 ## 2026-12-29 — Tooling audit + Dec 24 board publish
 
 - Lean helper (`lean.py`, workspace): `state` one-liner (next expansion HR-V, onboarded-unswept families, last-staged date per rotation model) and `stage-record` writer (compact JSON on stdin → full schema record appended to staging, validated, dup-refused, `--dry-run`); validation hardened (non-object records, bool-as-number, meets+excluded, prior-only dedupe).
